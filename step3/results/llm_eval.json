@@ -1,0 +1,5843 @@
+{
+ "headline": {
+  "LatticeKG engine (no LLM)": {
+   "latticekg": {
+    "temporal_mean_accuracy": 0.9487,
+    "control_mean_accuracy": 1.0,
+    "worst_paraphrase_spread": 0.0402
+   }
+  },
+  "gpt-oss-20b": {
+   "graphiti_ingest": {
+    "temporal_mean_accuracy": 0.5383,
+    "control_mean_accuracy": 0.986,
+    "worst_paraphrase_spread": 0.079
+   },
+   "graphiti_receipt": {
+    "temporal_mean_accuracy": 0.774,
+    "control_mean_accuracy": 0.997,
+    "worst_paraphrase_spread": 0.0963
+   },
+   "latticekg": {
+    "temporal_mean_accuracy": 0.9283,
+    "control_mean_accuracy": 0.996,
+    "worst_paraphrase_spread": 0.0664
+   },
+   "plain_kg": {
+    "temporal_mean_accuracy": 0.5407,
+    "control_mean_accuracy": 0.971,
+    "worst_paraphrase_spread": 0.0848
+   },
+   "text": {
+    "temporal_mean_accuracy": 0.8983,
+    "control_mean_accuracy": 0.999,
+    "worst_paraphrase_spread": 0.1155
+   }
+  },
+  "qwen3-32b": {
+   "graphiti_ingest": {
+    "temporal_mean_accuracy": 0.578,
+    "control_mean_accuracy": 0.992,
+    "worst_paraphrase_spread": 0.0782
+   },
+   "graphiti_receipt": {
+    "temporal_mean_accuracy": 0.775,
+    "control_mean_accuracy": 0.992,
+    "worst_paraphrase_spread": 0.0679
+   },
+   "latticekg": {
+    "temporal_mean_accuracy": 0.8957,
+    "control_mean_accuracy": 0.996,
+    "worst_paraphrase_spread": 0.0282
+   },
+   "plain_kg": {
+    "temporal_mean_accuracy": 0.5727,
+    "control_mean_accuracy": 0.99,
+    "worst_paraphrase_spread": 0.0748
+   },
+   "text": {
+    "temporal_mean_accuracy": 0.816,
+    "control_mean_accuracy": 0.996,
+    "worst_paraphrase_spread": 0.1315
+   }
+  },
+  "qwen3-32b +thinking": {
+   "graphiti_ingest": {
+    "temporal_mean_accuracy": 0.53,
+    "control_mean_accuracy": 0.9925,
+    "worst_paraphrase_spread": 0.1727
+   },
+   "graphiti_receipt": {
+    "temporal_mean_accuracy": 0.8267,
+    "control_mean_accuracy": 0.9925,
+    "worst_paraphrase_spread": 0.1652
+   },
+   "latticekg": {
+    "temporal_mean_accuracy": 0.9233,
+    "control_mean_accuracy": 0.9975,
+    "worst_paraphrase_spread": 0.0161
+   },
+   "plain_kg": {
+    "temporal_mean_accuracy": 0.56,
+    "control_mean_accuracy": 1.0,
+    "worst_paraphrase_spread": 0.2052
+   },
+   "text": {
+    "temporal_mean_accuracy": 0.93,
+    "control_mean_accuracy": 0.9975,
+    "worst_paraphrase_spread": 0.054
+   }
+  },
+  "qwen3-8b": {
+   "graphiti_ingest": {
+    "temporal_mean_accuracy": 0.5667,
+    "control_mean_accuracy": 0.997,
+    "worst_paraphrase_spread": 0.0679
+   },
+   "graphiti_receipt": {
+    "temporal_mean_accuracy": 0.744,
+    "control_mean_accuracy": 0.999,
+    "worst_paraphrase_spread": 0.1697
+   },
+   "latticekg": {
+    "temporal_mean_accuracy": 0.842,
+    "control_mean_accuracy": 0.999,
+    "worst_paraphrase_spread": 0.147
+   },
+   "plain_kg": {
+    "temporal_mean_accuracy": 0.605,
+    "control_mean_accuracy": 0.998,
+    "worst_paraphrase_spread": 0.0648
+   },
+   "text": {
+    "temporal_mean_accuracy": 0.8387,
+    "control_mean_accuracy": 0.999,
+    "worst_paraphrase_spread": 0.1183
+   }
+  }
+ },
+ "detail": {
+  "LatticeKG engine (no LLM)": {
+   "latticekg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.846,
+     "exact_accuracy": 0.555,
+     "brier": 0.0997,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.445,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.976,
+     "exact_accuracy": 0.896,
+     "brier": 0.0168,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.104,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.856,
+     "exact_accuracy": 0.64,
+     "brier": 0.0736,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.36,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.8,
+     "exact_accuracy": 0.52,
+     "brier": 0.1258,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.48,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.752,
+     "exact_accuracy": 0.164,
+     "brier": 0.1828,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.836,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.6539,
+     "exact_accuracy": 0.0,
+     "brier": 0.2242,
+     "confidently_wrong": 0.0,
+     "said_possible": 1.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.8301,
+     "exact_accuracy": 0.5737,
+     "brier": 0.1047,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.4263,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.8358,
+     "exact_accuracy": 0.5132,
+     "brier": 0.1049,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.4868,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.8703,
+     "exact_accuracy": 0.5793,
+     "brier": 0.0903,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.4207,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "gpt-oss-20b": {
+   "graphiti_ingest": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.602,
+     "exact_accuracy": 0.591,
+     "brier": 0.3801,
+     "confidently_wrong": 0.371,
+     "said_possible": 0.038,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.3825,
+     "exact_accuracy": 0.375,
+     "brier": 0.5866,
+     "confidently_wrong": 0.575,
+     "said_possible": 0.05,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.7483,
+     "exact_accuracy": 0.735,
+     "brier": 0.2423,
+     "confidently_wrong": 0.235,
+     "said_possible": 0.03,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.6108,
+     "exact_accuracy": 0.608,
+     "brier": 0.373,
+     "confidently_wrong": 0.3665,
+     "said_possible": 0.0256,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.6301,
+     "exact_accuracy": 0.627,
+     "brier": 0.3634,
+     "confidently_wrong": 0.3605,
+     "said_possible": 0.0125,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.5653,
+     "exact_accuracy": 0.538,
+     "brier": 0.4038,
+     "confidently_wrong": 0.386,
+     "said_possible": 0.076,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.506,
+     "exact_accuracy": 0.5,
+     "brier": 0.4933,
+     "confidently_wrong": 0.489,
+     "said_possible": 0.011,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.604,
+     "exact_accuracy": 0.604,
+     "brier": 0.396,
+     "confidently_wrong": 0.396,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.452,
+     "exact_accuracy": 0.452,
+     "brier": 0.548,
+     "confidently_wrong": 0.548,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.452,
+     "exact_accuracy": 0.448,
+     "brier": 0.548,
+     "confidently_wrong": 0.548,
+     "said_possible": 0.004,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.516,
+     "exact_accuracy": 0.496,
+     "brier": 0.481,
+     "confidently_wrong": 0.464,
+     "said_possible": 0.04,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.373,
+     "exact_accuracy": 0.3618,
+     "brier": 0.6253,
+     "confidently_wrong": 0.618,
+     "said_possible": 0.0202,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.6126,
+     "exact_accuracy": 0.6108,
+     "brier": 0.3874,
+     "confidently_wrong": 0.3856,
+     "said_possible": 0.0036,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5545,
+     "exact_accuracy": 0.5545,
+     "brier": 0.4455,
+     "confidently_wrong": 0.4455,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.4927,
+     "exact_accuracy": 0.4897,
+     "brier": 0.5073,
+     "confidently_wrong": 0.5015,
+     "said_possible": 0.0088,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.4755,
+     "exact_accuracy": 0.4611,
+     "brier": 0.5223,
+     "confidently_wrong": 0.5159,
+     "said_possible": 0.0231,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.507,
+     "exact_accuracy": 0.423,
+     "brier": 0.4829,
+     "confidently_wrong": 0.425,
+     "said_possible": 0.152,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.65,
+     "exact_accuracy": 0.55,
+     "brier": 0.3208,
+     "confidently_wrong": 0.3,
+     "said_possible": 0.15,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.364,
+     "exact_accuracy": 0.296,
+     "brier": 0.645,
+     "confidently_wrong": 0.55,
+     "said_possible": 0.154,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.5157,
+     "exact_accuracy": 0.4017,
+     "brier": 0.4549,
+     "confidently_wrong": 0.3704,
+     "said_possible": 0.2279,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.5144,
+     "exact_accuracy": 0.4185,
+     "brier": 0.4882,
+     "confidently_wrong": 0.4281,
+     "said_possible": 0.1534,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.4911,
+     "exact_accuracy": 0.4494,
+     "brier": 0.5072,
+     "confidently_wrong": 0.4792,
+     "said_possible": 0.0714,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.98,
+     "brier": 0.0043,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.018,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.988,
+     "exact_accuracy": 0.9639,
+     "brier": 0.0115,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.0301,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9944,
+     "exact_accuracy": 0.9777,
+     "brier": 0.0014,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0223,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.978,
+     "exact_accuracy": 0.89,
+     "brier": 0.0234,
+     "confidently_wrong": 0.014,
+     "said_possible": 0.096,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 0.9593,
+     "exact_accuracy": 0.843,
+     "brier": 0.0461,
+     "confidently_wrong": 0.0291,
+     "said_possible": 0.1279,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 0.9877,
+     "exact_accuracy": 0.9816,
+     "brier": 0.0126,
+     "confidently_wrong": 0.0123,
+     "said_possible": 0.0061,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9879,
+     "exact_accuracy": 0.8485,
+     "brier": 0.0103,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1515,
+     "unparsed": 0.0
+    }
+   },
+   "graphiti_receipt": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.841,
+     "exact_accuracy": 0.836,
+     "brier": 0.1538,
+     "confidently_wrong": 0.151,
+     "said_possible": 0.013,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.6075,
+     "exact_accuracy": 0.5975,
+     "brier": 0.3807,
+     "confidently_wrong": 0.375,
+     "said_possible": 0.0275,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.9967,
+     "exact_accuracy": 0.995,
+     "brier": 0.0025,
+     "confidently_wrong": 0.0017,
+     "said_possible": 0.0033,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.8097,
+     "exact_accuracy": 0.8097,
+     "brier": 0.1854,
+     "confidently_wrong": 0.1818,
+     "said_possible": 0.0085,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.906,
+     "exact_accuracy": 0.906,
+     "brier": 0.0908,
+     "confidently_wrong": 0.0909,
+     "said_possible": 0.0031,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.8116,
+     "exact_accuracy": 0.7964,
+     "brier": 0.1811,
+     "confidently_wrong": 0.1763,
+     "said_possible": 0.0274,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.507,
+     "exact_accuracy": 0.5,
+     "brier": 0.4925,
+     "confidently_wrong": 0.488,
+     "said_possible": 0.012,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.604,
+     "exact_accuracy": 0.604,
+     "brier": 0.396,
+     "confidently_wrong": 0.396,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.452,
+     "exact_accuracy": 0.452,
+     "brier": 0.548,
+     "confidently_wrong": 0.548,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.452,
+     "exact_accuracy": 0.452,
+     "brier": 0.5479,
+     "confidently_wrong": 0.548,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.52,
+     "exact_accuracy": 0.492,
+     "brier": 0.4779,
+     "confidently_wrong": 0.46,
+     "said_possible": 0.048,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.3753,
+     "exact_accuracy": 0.3618,
+     "brier": 0.623,
+     "confidently_wrong": 0.6157,
+     "said_possible": 0.0225,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.6126,
+     "exact_accuracy": 0.6108,
+     "brier": 0.3878,
+     "confidently_wrong": 0.3856,
+     "said_possible": 0.0036,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5545,
+     "exact_accuracy": 0.5545,
+     "brier": 0.4455,
+     "confidently_wrong": 0.4455,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.4927,
+     "exact_accuracy": 0.4897,
+     "brier": 0.5073,
+     "confidently_wrong": 0.5015,
+     "said_possible": 0.0088,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.4784,
+     "exact_accuracy": 0.4611,
+     "brier": 0.5202,
+     "confidently_wrong": 0.513,
+     "said_possible": 0.0259,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.974,
+     "exact_accuracy": 0.973,
+     "brier": 0.0259,
+     "confidently_wrong": 0.024,
+     "said_possible": 0.003,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.962,
+     "exact_accuracy": 0.962,
+     "brier": 0.038,
+     "confidently_wrong": 0.038,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.986,
+     "exact_accuracy": 0.984,
+     "brier": 0.0137,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.006,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.9943,
+     "exact_accuracy": 0.9943,
+     "brier": 0.0057,
+     "confidently_wrong": 0.0028,
+     "said_possible": 0.0028,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.9297,
+     "exact_accuracy": 0.9265,
+     "brier": 0.0699,
+     "confidently_wrong": 0.0671,
+     "said_possible": 0.0064,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.994,
+     "brier": 0.006,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.994,
+     "brier": 0.002,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.004,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.9819,
+     "brier": 0.006,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.012,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.996,
+     "exact_accuracy": 0.96,
+     "brier": 0.0025,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.038,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9593,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0407,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 0.9939,
+     "exact_accuracy": 0.9939,
+     "brier": 0.006,
+     "confidently_wrong": 0.0061,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9939,
+     "exact_accuracy": 0.9273,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0727,
+     "unparsed": 0.0
+    }
+   },
+   "latticekg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.943,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.057,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9375,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0625,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9467,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0533,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9943,
+     "brier": 0.0014,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0057,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9749,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0251,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.8571,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1429,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.789,
+     "exact_accuracy": 0.495,
+     "brier": 0.1728,
+     "confidently_wrong": 0.061,
+     "said_possible": 0.443,
+     "unparsed": 0.001
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.972,
+     "exact_accuracy": 0.772,
+     "brier": 0.0616,
+     "confidently_wrong": 0.016,
+     "said_possible": 0.212,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.876,
+     "exact_accuracy": 0.5,
+     "brier": 0.1618,
+     "confidently_wrong": 0.072,
+     "said_possible": 0.424,
+     "unparsed": 0.004
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.784,
+     "exact_accuracy": 0.388,
+     "brier": 0.1975,
+     "confidently_wrong": 0.024,
+     "said_possible": 0.588,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.524,
+     "exact_accuracy": 0.32,
+     "brier": 0.2704,
+     "confidently_wrong": 0.132,
+     "said_possible": 0.548,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5506,
+     "exact_accuracy": 0.1708,
+     "brier": 0.308,
+     "confidently_wrong": 0.1213,
+     "said_possible": 0.7079,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.9802,
+     "exact_accuracy": 0.755,
+     "brier": 0.0644,
+     "confidently_wrong": 0.0126,
+     "said_possible": 0.2306,
+     "unparsed": 0.0018
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.8301,
+     "exact_accuracy": 0.5769,
+     "brier": 0.143,
+     "confidently_wrong": 0.0609,
+     "said_possible": 0.3622,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.7771,
+     "exact_accuracy": 0.5103,
+     "brier": 0.181,
+     "confidently_wrong": 0.0645,
+     "said_possible": 0.4223,
+     "unparsed": 0.0029
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.7637,
+     "exact_accuracy": 0.4063,
+     "brier": 0.1916,
+     "confidently_wrong": 0.0576,
+     "said_possible": 0.536,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.996,
+     "exact_accuracy": 0.977,
+     "brier": 0.0011,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.023,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.992,
+     "exact_accuracy": 0.954,
+     "brier": 0.0022,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.046,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9886,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0114,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.9968,
+     "exact_accuracy": 0.9968,
+     "brier": 0.0012,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0032,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.9911,
+     "exact_accuracy": 0.9464,
+     "brier": 0.0022,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0536,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.988,
+     "brier": 0.0065,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.008,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.9819,
+     "exact_accuracy": 0.9639,
+     "brier": 0.0196,
+     "confidently_wrong": 0.012,
+     "said_possible": 0.0241,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.982,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.018,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9939,
+     "exact_accuracy": 0.9455,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0545,
+     "unparsed": 0.0
+    }
+   },
+   "plain_kg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.566,
+     "exact_accuracy": 0.449,
+     "brier": 0.3611,
+     "confidently_wrong": 0.281,
+     "said_possible": 0.27,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.2575,
+     "exact_accuracy": 0.2075,
+     "brier": 0.6639,
+     "confidently_wrong": 0.64,
+     "said_possible": 0.1525,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.7717,
+     "exact_accuracy": 0.61,
+     "brier": 0.1592,
+     "confidently_wrong": 0.0417,
+     "said_possible": 0.3483,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.5597,
+     "exact_accuracy": 0.5057,
+     "brier": 0.3637,
+     "confidently_wrong": 0.304,
+     "said_possible": 0.1903,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.5549,
+     "exact_accuracy": 0.3981,
+     "brier": 0.3498,
+     "confidently_wrong": 0.2539,
+     "said_possible": 0.348,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.5836,
+     "exact_accuracy": 0.4377,
+     "brier": 0.3692,
+     "confidently_wrong": 0.2827,
+     "said_possible": 0.2796,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.505,
+     "exact_accuracy": 0.505,
+     "brier": 0.495,
+     "confidently_wrong": 0.495,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.604,
+     "exact_accuracy": 0.604,
+     "brier": 0.396,
+     "confidently_wrong": 0.396,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.452,
+     "exact_accuracy": 0.452,
+     "brier": 0.548,
+     "confidently_wrong": 0.548,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.452,
+     "exact_accuracy": 0.452,
+     "brier": 0.548,
+     "confidently_wrong": 0.548,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.512,
+     "exact_accuracy": 0.512,
+     "brier": 0.488,
+     "confidently_wrong": 0.488,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.3685,
+     "exact_accuracy": 0.3685,
+     "brier": 0.6315,
+     "confidently_wrong": 0.6315,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.6144,
+     "exact_accuracy": 0.6144,
+     "brier": 0.3856,
+     "confidently_wrong": 0.3856,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5545,
+     "exact_accuracy": 0.5545,
+     "brier": 0.4455,
+     "confidently_wrong": 0.4455,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.4956,
+     "exact_accuracy": 0.4956,
+     "brier": 0.5044,
+     "confidently_wrong": 0.5044,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.4697,
+     "exact_accuracy": 0.4697,
+     "brier": 0.5303,
+     "confidently_wrong": 0.5303,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.551,
+     "exact_accuracy": 0.313,
+     "brier": 0.3481,
+     "confidently_wrong": 0.214,
+     "said_possible": 0.473,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.186,
+     "exact_accuracy": 0.074,
+     "brier": 0.5215,
+     "confidently_wrong": 0.426,
+     "said_possible": 0.5,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.916,
+     "exact_accuracy": 0.552,
+     "brier": 0.1746,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.446,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.547,
+     "exact_accuracy": 0.4644,
+     "brier": 0.386,
+     "confidently_wrong": 0.3191,
+     "said_possible": 0.2165,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.5367,
+     "exact_accuracy": 0.1885,
+     "brier": 0.3532,
+     "confidently_wrong": 0.1693,
+     "said_possible": 0.6422,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.5685,
+     "exact_accuracy": 0.2708,
+     "brier": 0.3036,
+     "confidently_wrong": 0.1458,
+     "said_possible": 0.5833,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.974,
+     "exact_accuracy": 0.938,
+     "brier": 0.0174,
+     "confidently_wrong": 0.014,
+     "said_possible": 0.048,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.9578,
+     "exact_accuracy": 0.8855,
+     "brier": 0.0213,
+     "confidently_wrong": 0.012,
+     "said_possible": 0.1024,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 0.9742,
+     "exact_accuracy": 0.9613,
+     "brier": 0.0258,
+     "confidently_wrong": 0.0258,
+     "said_possible": 0.0129,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9888,
+     "exact_accuracy": 0.9665,
+     "brier": 0.0065,
+     "confidently_wrong": 0.0056,
+     "said_possible": 0.0279,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.968,
+     "exact_accuracy": 0.866,
+     "brier": 0.008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.134,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 0.9186,
+     "exact_accuracy": 0.75,
+     "brier": 0.0204,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.25,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9877,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0123,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9879,
+     "exact_accuracy": 0.8667,
+     "brier": 0.0031,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1333,
+     "unparsed": 0.0
+    }
+   },
+   "text": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.962,
+     "exact_accuracy": 0.958,
+     "brier": 0.024,
+     "confidently_wrong": 0.019,
+     "said_possible": 0.023,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.9225,
+     "exact_accuracy": 0.9175,
+     "brier": 0.0557,
+     "confidently_wrong": 0.0475,
+     "said_possible": 0.035,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.9883,
+     "exact_accuracy": 0.985,
+     "brier": 0.0029,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.8845,
+     "exact_accuracy": 0.8723,
+     "brier": 0.073,
+     "confidently_wrong": 0.0578,
+     "said_possible": 0.0699,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.736,
+     "exact_accuracy": 0.342,
+     "brier": 0.273,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.648,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.968,
+     "exact_accuracy": 0.776,
+     "brier": 0.0577,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.22,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.868,
+     "exact_accuracy": 0.408,
+     "brier": 0.1661,
+     "confidently_wrong": 0.032,
+     "said_possible": 0.56,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.62,
+     "exact_accuracy": 0.184,
+     "brier": 0.37,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.812,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.488,
+     "exact_accuracy": 0.0,
+     "brier": 0.498,
+     "confidently_wrong": 0.0,
+     "said_possible": 1.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5843,
+     "exact_accuracy": 0.009,
+     "brier": 0.3928,
+     "confidently_wrong": 0.0067,
+     "said_possible": 0.9843,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.8577,
+     "exact_accuracy": 0.609,
+     "brier": 0.1768,
+     "confidently_wrong": 0.0126,
+     "said_possible": 0.3784,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.734,
+     "exact_accuracy": 0.3269,
+     "brier": 0.2887,
+     "confidently_wrong": 0.0096,
+     "said_possible": 0.6635,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.7009,
+     "exact_accuracy": 0.3109,
+     "brier": 0.3098,
+     "confidently_wrong": 0.0117,
+     "said_possible": 0.6774,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.7723,
+     "exact_accuracy": 0.3862,
+     "brier": 0.2225,
+     "confidently_wrong": 0.0086,
+     "said_possible": 0.6052,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.997,
+     "exact_accuracy": 0.997,
+     "brier": 0.003,
+     "confidently_wrong": 0.003,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.994,
+     "brier": 0.006,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.9936,
+     "exact_accuracy": 0.9936,
+     "brier": 0.0064,
+     "confidently_wrong": 0.0064,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.997,
+     "exact_accuracy": 0.997,
+     "brier": 0.003,
+     "confidently_wrong": 0.003,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.986,
+     "brier": 0.0024,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.012,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.9639,
+     "brier": 0.0066,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.0301,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9944,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0056,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.96,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.04,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9942,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0058,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.8848,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1152,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "qwen3-32b": {
+   "graphiti_ingest": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.673,
+     "exact_accuracy": 0.666,
+     "brier": 0.3252,
+     "confidently_wrong": 0.323,
+     "said_possible": 0.011,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.7125,
+     "exact_accuracy": 0.7125,
+     "brier": 0.2784,
+     "confidently_wrong": 0.2775,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.6467,
+     "exact_accuracy": 0.635,
+     "brier": 0.3563,
+     "confidently_wrong": 0.3533,
+     "said_possible": 0.0117,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.7074,
+     "exact_accuracy": 0.7017,
+     "brier": 0.2882,
+     "confidently_wrong": 0.2869,
+     "said_possible": 0.0114,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.6803,
+     "exact_accuracy": 0.6803,
+     "brier": 0.3175,
+     "confidently_wrong": 0.3166,
+     "said_possible": 0.0031,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.6292,
+     "exact_accuracy": 0.614,
+     "brier": 0.372,
+     "confidently_wrong": 0.3678,
+     "said_possible": 0.0182,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.557,
+     "exact_accuracy": 0.483,
+     "brier": 0.4012,
+     "confidently_wrong": 0.368,
+     "said_possible": 0.149,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.788,
+     "exact_accuracy": 0.756,
+     "brier": 0.2182,
+     "confidently_wrong": 0.212,
+     "said_possible": 0.032,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.496,
+     "exact_accuracy": 0.484,
+     "brier": 0.4979,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.016,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.448,
+     "exact_accuracy": 0.448,
+     "brier": 0.5447,
+     "confidently_wrong": 0.552,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.496,
+     "exact_accuracy": 0.244,
+     "brier": 0.3438,
+     "confidently_wrong": 0.208,
+     "said_possible": 0.548,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.4539,
+     "exact_accuracy": 0.3506,
+     "brier": 0.4413,
+     "confidently_wrong": 0.3775,
+     "said_possible": 0.2719,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.6396,
+     "exact_accuracy": 0.5892,
+     "brier": 0.369,
+     "confidently_wrong": 0.3604,
+     "said_possible": 0.0505,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.6026,
+     "exact_accuracy": 0.5321,
+     "brier": 0.3723,
+     "confidently_wrong": 0.3462,
+     "said_possible": 0.1218,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.5337,
+     "exact_accuracy": 0.4839,
+     "brier": 0.4175,
+     "confidently_wrong": 0.393,
+     "said_possible": 0.1232,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.5389,
+     "exact_accuracy": 0.438,
+     "brier": 0.411,
+     "confidently_wrong": 0.3631,
+     "said_possible": 0.1988,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.504,
+     "exact_accuracy": 0.504,
+     "brier": 0.496,
+     "confidently_wrong": 0.496,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.886,
+     "exact_accuracy": 0.886,
+     "brier": 0.114,
+     "confidently_wrong": 0.114,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.122,
+     "exact_accuracy": 0.122,
+     "brier": 0.878,
+     "confidently_wrong": 0.878,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.4872,
+     "exact_accuracy": 0.4872,
+     "brier": 0.5128,
+     "confidently_wrong": 0.5128,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.5527,
+     "exact_accuracy": 0.5527,
+     "brier": 0.4473,
+     "confidently_wrong": 0.4473,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.4762,
+     "exact_accuracy": 0.4762,
+     "brier": 0.5238,
+     "confidently_wrong": 0.5238,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.97,
+     "brier": 0.009,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.028,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9518,
+     "brier": 0.012,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0482,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9742,
+     "brier": 0.0065,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0258,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9944,
+     "exact_accuracy": 0.9832,
+     "brier": 0.0084,
+     "confidently_wrong": 0.0056,
+     "said_possible": 0.0112,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.986,
+     "exact_accuracy": 0.986,
+     "brier": 0.0035,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.014,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9576,
+     "exact_accuracy": 0.9576,
+     "brier": 0.0106,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0424,
+     "unparsed": 0.0
+    }
+   },
+   "graphiti_receipt": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.825,
+     "exact_accuracy": 0.819,
+     "brier": 0.1721,
+     "confidently_wrong": 0.171,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.705,
+     "exact_accuracy": 0.705,
+     "brier": 0.2842,
+     "confidently_wrong": 0.285,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.905,
+     "exact_accuracy": 0.895,
+     "brier": 0.0974,
+     "confidently_wrong": 0.095,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.8551,
+     "exact_accuracy": 0.8494,
+     "brier": 0.1431,
+     "confidently_wrong": 0.142,
+     "said_possible": 0.0085,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.8307,
+     "exact_accuracy": 0.8307,
+     "brier": 0.1638,
+     "confidently_wrong": 0.1661,
+     "said_possible": 0.0031,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.7872,
+     "exact_accuracy": 0.7751,
+     "brier": 0.2112,
+     "confidently_wrong": 0.2067,
+     "said_possible": 0.0182,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.53,
+     "exact_accuracy": 0.497,
+     "brier": 0.4365,
+     "confidently_wrong": 0.421,
+     "said_possible": 0.082,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.676,
+     "exact_accuracy": 0.668,
+     "brier": 0.3216,
+     "confidently_wrong": 0.324,
+     "said_possible": 0.008,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.468,
+     "exact_accuracy": 0.464,
+     "brier": 0.5258,
+     "confidently_wrong": 0.532,
+     "said_possible": 0.004,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.444,
+     "exact_accuracy": 0.444,
+     "brier": 0.5486,
+     "confidently_wrong": 0.556,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.532,
+     "exact_accuracy": 0.412,
+     "brier": 0.3499,
+     "confidently_wrong": 0.272,
+     "said_possible": 0.316,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.427,
+     "exact_accuracy": 0.3753,
+     "brier": 0.4984,
+     "confidently_wrong": 0.4629,
+     "said_possible": 0.1618,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.6126,
+     "exact_accuracy": 0.5946,
+     "brier": 0.3868,
+     "confidently_wrong": 0.3874,
+     "said_possible": 0.018,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5609,
+     "exact_accuracy": 0.5353,
+     "brier": 0.4179,
+     "confidently_wrong": 0.4103,
+     "said_possible": 0.0545,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.5103,
+     "exact_accuracy": 0.4927,
+     "brier": 0.4522,
+     "confidently_wrong": 0.4428,
+     "said_possible": 0.0645,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.5216,
+     "exact_accuracy": 0.4669,
+     "brier": 0.4378,
+     "confidently_wrong": 0.4092,
+     "said_possible": 0.1239,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.97,
+     "exact_accuracy": 0.97,
+     "brier": 0.03,
+     "confidently_wrong": 0.03,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.972,
+     "exact_accuracy": 0.972,
+     "brier": 0.0281,
+     "confidently_wrong": 0.028,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.968,
+     "exact_accuracy": 0.968,
+     "brier": 0.0318,
+     "confidently_wrong": 0.032,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.9801,
+     "exact_accuracy": 0.9801,
+     "brier": 0.0198,
+     "confidently_wrong": 0.0199,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.9457,
+     "exact_accuracy": 0.9457,
+     "brier": 0.0544,
+     "confidently_wrong": 0.0543,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.9821,
+     "exact_accuracy": 0.9821,
+     "brier": 0.0179,
+     "confidently_wrong": 0.0179,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.996,
+     "exact_accuracy": 0.982,
+     "brier": 0.006,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.016,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.9578,
+     "brier": 0.0105,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0422,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9944,
+     "exact_accuracy": 0.9888,
+     "brier": 0.007,
+     "confidently_wrong": 0.0056,
+     "said_possible": 0.0056,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.988,
+     "exact_accuracy": 0.988,
+     "brier": 0.003,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.012,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9636,
+     "exact_accuracy": 0.9636,
+     "brier": 0.0091,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0364,
+     "unparsed": 0.0
+    }
+   },
+   "latticekg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.99,
+     "exact_accuracy": 0.987,
+     "brier": 0.0108,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.003,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.9833,
+     "exact_accuracy": 0.9783,
+     "brier": 0.0179,
+     "confidently_wrong": 0.0167,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.9718,
+     "exact_accuracy": 0.9718,
+     "brier": 0.0282,
+     "confidently_wrong": 0.0282,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.997,
+     "exact_accuracy": 0.9878,
+     "brier": 0.0053,
+     "confidently_wrong": 0.003,
+     "said_possible": 0.0091,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.706,
+     "exact_accuracy": 0.511,
+     "brier": 0.2415,
+     "confidently_wrong": 0.168,
+     "said_possible": 0.321,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.856,
+     "exact_accuracy": 0.74,
+     "brier": 0.1637,
+     "confidently_wrong": 0.14,
+     "said_possible": 0.12,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.724,
+     "exact_accuracy": 0.472,
+     "brier": 0.2585,
+     "confidently_wrong": 0.184,
+     "said_possible": 0.344,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.624,
+     "exact_accuracy": 0.276,
+     "brier": 0.2878,
+     "confidently_wrong": 0.152,
+     "said_possible": 0.572,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.62,
+     "exact_accuracy": 0.556,
+     "brier": 0.2562,
+     "confidently_wrong": 0.196,
+     "said_possible": 0.248,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.591,
+     "exact_accuracy": 0.3483,
+     "brier": 0.3194,
+     "confidently_wrong": 0.218,
+     "said_possible": 0.4337,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.7982,
+     "exact_accuracy": 0.6414,
+     "brier": 0.1791,
+     "confidently_wrong": 0.1279,
+     "said_possible": 0.2306,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.6955,
+     "exact_accuracy": 0.5256,
+     "brier": 0.262,
+     "confidently_wrong": 0.2019,
+     "said_possible": 0.2724,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.7009,
+     "exact_accuracy": 0.5806,
+     "brier": 0.2639,
+     "confidently_wrong": 0.2229,
+     "said_possible": 0.1965,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.7205,
+     "exact_accuracy": 0.4294,
+     "brier": 0.2011,
+     "confidently_wrong": 0.0836,
+     "said_possible": 0.487,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.991,
+     "exact_accuracy": 0.991,
+     "brier": 0.009,
+     "confidently_wrong": 0.009,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.982,
+     "exact_accuracy": 0.982,
+     "brier": 0.018,
+     "confidently_wrong": 0.018,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.9972,
+     "exact_accuracy": 0.9972,
+     "brier": 0.0029,
+     "confidently_wrong": 0.0028,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.9776,
+     "exact_accuracy": 0.9776,
+     "brier": 0.0224,
+     "confidently_wrong": 0.0224,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.997,
+     "exact_accuracy": 0.997,
+     "brier": 0.003,
+     "confidently_wrong": 0.003,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.992,
+     "brier": 0.002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.008,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9819,
+     "brier": 0.0045,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0181,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9935,
+     "brier": 0.0016,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0065,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.992,
+     "exact_accuracy": 0.99,
+     "brier": 0.0021,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9758,
+     "exact_accuracy": 0.9697,
+     "brier": 0.0063,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0303,
+     "unparsed": 0.0
+    }
+   },
+   "plain_kg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.669,
+     "exact_accuracy": 0.62,
+     "brier": 0.2984,
+     "confidently_wrong": 0.277,
+     "said_possible": 0.103,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.525,
+     "exact_accuracy": 0.525,
+     "brier": 0.4478,
+     "confidently_wrong": 0.45,
+     "said_possible": 0.025,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.765,
+     "exact_accuracy": 0.6833,
+     "brier": 0.1988,
+     "confidently_wrong": 0.1617,
+     "said_possible": 0.155,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.6847,
+     "exact_accuracy": 0.6506,
+     "brier": 0.2963,
+     "confidently_wrong": 0.2869,
+     "said_possible": 0.0625,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.6959,
+     "exact_accuracy": 0.6614,
+     "brier": 0.2621,
+     "confidently_wrong": 0.2445,
+     "said_possible": 0.094,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.6261,
+     "exact_accuracy": 0.5471,
+     "brier": 0.3358,
+     "confidently_wrong": 0.2979,
+     "said_possible": 0.155,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.495,
+     "exact_accuracy": 0.495,
+     "brier": 0.4987,
+     "confidently_wrong": 0.505,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.588,
+     "exact_accuracy": 0.588,
+     "brier": 0.4058,
+     "confidently_wrong": 0.412,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.444,
+     "exact_accuracy": 0.444,
+     "brier": 0.5467,
+     "confidently_wrong": 0.556,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.456,
+     "exact_accuracy": 0.456,
+     "brier": 0.5346,
+     "confidently_wrong": 0.544,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.492,
+     "exact_accuracy": 0.492,
+     "brier": 0.5078,
+     "confidently_wrong": 0.508,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.3663,
+     "exact_accuracy": 0.3663,
+     "brier": 0.6282,
+     "confidently_wrong": 0.6337,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.5982,
+     "exact_accuracy": 0.5982,
+     "brier": 0.395,
+     "confidently_wrong": 0.4018,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5417,
+     "exact_accuracy": 0.5417,
+     "brier": 0.4522,
+     "confidently_wrong": 0.4583,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.4809,
+     "exact_accuracy": 0.4809,
+     "brier": 0.513,
+     "confidently_wrong": 0.5191,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.4669,
+     "exact_accuracy": 0.4669,
+     "brier": 0.5266,
+     "confidently_wrong": 0.5331,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.554,
+     "exact_accuracy": 0.554,
+     "brier": 0.4453,
+     "confidently_wrong": 0.445,
+     "said_possible": 0.001,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.234,
+     "exact_accuracy": 0.234,
+     "brier": 0.7645,
+     "confidently_wrong": 0.764,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.874,
+     "exact_accuracy": 0.874,
+     "brier": 0.126,
+     "confidently_wrong": 0.126,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.5584,
+     "exact_accuracy": 0.5584,
+     "brier": 0.4416,
+     "confidently_wrong": 0.4416,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.5272,
+     "exact_accuracy": 0.5272,
+     "brier": 0.4729,
+     "confidently_wrong": 0.4728,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.5744,
+     "exact_accuracy": 0.5744,
+     "brier": 0.4234,
+     "confidently_wrong": 0.4226,
+     "said_possible": 0.003,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.99,
+     "exact_accuracy": 0.988,
+     "brier": 0.01,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.988,
+     "exact_accuracy": 0.9819,
+     "brier": 0.0124,
+     "confidently_wrong": 0.012,
+     "said_possible": 0.006,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 0.9806,
+     "exact_accuracy": 0.9806,
+     "brier": 0.0191,
+     "confidently_wrong": 0.0194,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.99,
+     "exact_accuracy": 0.988,
+     "brier": 0.0027,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.012,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 0.9942,
+     "exact_accuracy": 0.9942,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0058,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9758,
+     "exact_accuracy": 0.9697,
+     "brier": 0.0066,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0303,
+     "unparsed": 0.0
+    }
+   },
+   "text": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.878,
+     "exact_accuracy": 0.878,
+     "brier": 0.1195,
+     "confidently_wrong": 0.122,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.885,
+     "exact_accuracy": 0.885,
+     "brier": 0.1123,
+     "confidently_wrong": 0.115,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.8733,
+     "exact_accuracy": 0.8733,
+     "brier": 0.1243,
+     "confidently_wrong": 0.1267,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.929,
+     "exact_accuracy": 0.929,
+     "brier": 0.068,
+     "confidently_wrong": 0.071,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.8464,
+     "exact_accuracy": 0.8464,
+     "brier": 0.1518,
+     "confidently_wrong": 0.1536,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.8541,
+     "exact_accuracy": 0.8541,
+     "brier": 0.1434,
+     "confidently_wrong": 0.1459,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.722,
+     "exact_accuracy": 0.499,
+     "brier": 0.2463,
+     "confidently_wrong": 0.177,
+     "said_possible": 0.324,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.912,
+     "exact_accuracy": 0.908,
+     "brier": 0.0854,
+     "confidently_wrong": 0.088,
+     "said_possible": 0.004,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.66,
+     "exact_accuracy": 0.452,
+     "brier": 0.3493,
+     "confidently_wrong": 0.32,
+     "said_possible": 0.228,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.696,
+     "exact_accuracy": 0.508,
+     "brier": 0.3204,
+     "confidently_wrong": 0.284,
+     "said_possible": 0.208,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.62,
+     "exact_accuracy": 0.128,
+     "brier": 0.23,
+     "confidently_wrong": 0.016,
+     "said_possible": 0.856,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5146,
+     "exact_accuracy": 0.2472,
+     "brier": 0.3648,
+     "confidently_wrong": 0.2584,
+     "said_possible": 0.4944,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.8883,
+     "exact_accuracy": 0.7009,
+     "brier": 0.1512,
+     "confidently_wrong": 0.1117,
+     "said_possible": 0.1874,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.7724,
+     "exact_accuracy": 0.4904,
+     "brier": 0.2072,
+     "confidently_wrong": 0.1186,
+     "said_possible": 0.391,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.6979,
+     "exact_accuracy": 0.4868,
+     "brier": 0.2621,
+     "confidently_wrong": 0.1906,
+     "said_possible": 0.3226,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.7003,
+     "exact_accuracy": 0.5187,
+     "brier": 0.2658,
+     "confidently_wrong": 0.2161,
+     "said_possible": 0.2651,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.848,
+     "exact_accuracy": 0.848,
+     "brier": 0.1453,
+     "confidently_wrong": 0.152,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.696,
+     "exact_accuracy": 0.696,
+     "brier": 0.2898,
+     "confidently_wrong": 0.304,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.9202,
+     "exact_accuracy": 0.9202,
+     "brier": 0.0731,
+     "confidently_wrong": 0.0798,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.8307,
+     "exact_accuracy": 0.8307,
+     "brier": 0.1585,
+     "confidently_wrong": 0.1693,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.7887,
+     "exact_accuracy": 0.7887,
+     "brier": 0.2084,
+     "confidently_wrong": 0.2113,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.992,
+     "exact_accuracy": 0.992,
+     "brier": 0.002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.008,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9758,
+     "exact_accuracy": 0.9758,
+     "brier": 0.0061,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0242,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "qwen3-32b +thinking": {
+   "graphiti_ingest": {
+    "A": {
+     "n": 200,
+     "accuracy": 0.63,
+     "exact_accuracy": 0.615,
+     "brier": 0.3533,
+     "confidently_wrong": 0.365,
+     "said_possible": 0.02,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 75,
+     "accuracy": 0.72,
+     "exact_accuracy": 0.72,
+     "brier": 0.2629,
+     "confidently_wrong": 0.2667,
+     "said_possible": 0.0133,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 125,
+     "accuracy": 0.576,
+     "exact_accuracy": 0.552,
+     "brier": 0.4076,
+     "confidently_wrong": 0.424,
+     "said_possible": 0.024,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 60,
+     "accuracy": 0.6667,
+     "exact_accuracy": 0.65,
+     "brier": 0.303,
+     "confidently_wrong": 0.3167,
+     "said_possible": 0.0333,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 76,
+     "accuracy": 0.6579,
+     "exact_accuracy": 0.6447,
+     "brier": 0.3319,
+     "confidently_wrong": 0.3421,
+     "said_possible": 0.0132,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 64,
+     "accuracy": 0.5625,
+     "exact_accuracy": 0.5469,
+     "brier": 0.426,
+     "confidently_wrong": 0.4375,
+     "said_possible": 0.0156,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 200,
+     "accuracy": 0.53,
+     "exact_accuracy": 0.525,
+     "brier": 0.4608,
+     "confidently_wrong": 0.47,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 62,
+     "accuracy": 0.629,
+     "exact_accuracy": 0.6129,
+     "brier": 0.359,
+     "confidently_wrong": 0.371,
+     "said_possible": 0.0161,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 42,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.4903,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 44,
+     "accuracy": 0.4545,
+     "exact_accuracy": 0.4545,
+     "brier": 0.5296,
+     "confidently_wrong": 0.5455,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 52,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.5,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 86,
+     "accuracy": 0.3953,
+     "exact_accuracy": 0.3953,
+     "brier": 0.5967,
+     "confidently_wrong": 0.6047,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 114,
+     "accuracy": 0.6316,
+     "exact_accuracy": 0.6228,
+     "brier": 0.3582,
+     "confidently_wrong": 0.3684,
+     "said_possible": 0.0088,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 65,
+     "accuracy": 0.6,
+     "exact_accuracy": 0.5846,
+     "brier": 0.3955,
+     "confidently_wrong": 0.4,
+     "said_possible": 0.0154,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 66,
+     "accuracy": 0.5606,
+     "exact_accuracy": 0.5606,
+     "brier": 0.4362,
+     "confidently_wrong": 0.4394,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 69,
+     "accuracy": 0.4348,
+     "exact_accuracy": 0.4348,
+     "brier": 0.5457,
+     "confidently_wrong": 0.5652,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 200,
+     "accuracy": 0.43,
+     "exact_accuracy": 0.43,
+     "brier": 0.5454,
+     "confidently_wrong": 0.57,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 88,
+     "accuracy": 0.9659,
+     "exact_accuracy": 0.9659,
+     "brier": 0.0357,
+     "confidently_wrong": 0.0341,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 112,
+     "accuracy": 0.0089,
+     "exact_accuracy": 0.0089,
+     "brier": 0.9458,
+     "confidently_wrong": 0.9911,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 70,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.4676,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 55,
+     "accuracy": 0.3273,
+     "exact_accuracy": 0.3273,
+     "brier": 0.6514,
+     "confidently_wrong": 0.6727,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 75,
+     "accuracy": 0.44,
+     "exact_accuracy": 0.44,
+     "brier": 0.5402,
+     "confidently_wrong": 0.56,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 200,
+     "accuracy": 0.995,
+     "exact_accuracy": 0.99,
+     "brier": 0.0065,
+     "confidently_wrong": 0.005,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0003,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 53,
+     "accuracy": 0.9811,
+     "exact_accuracy": 0.9623,
+     "brier": 0.0239,
+     "confidently_wrong": 0.0189,
+     "said_possible": 0.0189,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 77,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 200,
+     "accuracy": 0.99,
+     "exact_accuracy": 0.975,
+     "brier": 0.0041,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.025,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 72,
+     "accuracy": 0.9861,
+     "exact_accuracy": 0.9861,
+     "brier": 0.004,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0139,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 66,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 62,
+     "accuracy": 0.9839,
+     "exact_accuracy": 0.9355,
+     "brier": 0.0085,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0645,
+     "unparsed": 0.0
+    }
+   },
+   "graphiti_receipt": {
+    "A": {
+     "n": 200,
+     "accuracy": 0.955,
+     "exact_accuracy": 0.955,
+     "brier": 0.0455,
+     "confidently_wrong": 0.045,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 75,
+     "accuracy": 0.8933,
+     "exact_accuracy": 0.8933,
+     "brier": 0.1069,
+     "confidently_wrong": 0.1067,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 125,
+     "accuracy": 0.992,
+     "exact_accuracy": 0.992,
+     "brier": 0.0087,
+     "confidently_wrong": 0.008,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 60,
+     "accuracy": 0.9667,
+     "exact_accuracy": 0.9667,
+     "brier": 0.0326,
+     "confidently_wrong": 0.0333,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 76,
+     "accuracy": 0.9868,
+     "exact_accuracy": 0.9868,
+     "brier": 0.014,
+     "confidently_wrong": 0.0132,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 64,
+     "accuracy": 0.9062,
+     "exact_accuracy": 0.9062,
+     "brier": 0.095,
+     "confidently_wrong": 0.0938,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 200,
+     "accuracy": 0.53,
+     "exact_accuracy": 0.53,
+     "brier": 0.4563,
+     "confidently_wrong": 0.47,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 62,
+     "accuracy": 0.629,
+     "exact_accuracy": 0.629,
+     "brier": 0.3516,
+     "confidently_wrong": 0.371,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 42,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.4828,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 44,
+     "accuracy": 0.4545,
+     "exact_accuracy": 0.4545,
+     "brier": 0.5315,
+     "confidently_wrong": 0.5455,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 52,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.4962,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 86,
+     "accuracy": 0.3953,
+     "exact_accuracy": 0.3953,
+     "brier": 0.5953,
+     "confidently_wrong": 0.6047,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 114,
+     "accuracy": 0.6316,
+     "exact_accuracy": 0.6316,
+     "brier": 0.3515,
+     "confidently_wrong": 0.3684,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 65,
+     "accuracy": 0.6,
+     "exact_accuracy": 0.6,
+     "brier": 0.3963,
+     "confidently_wrong": 0.4,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 66,
+     "accuracy": 0.5606,
+     "exact_accuracy": 0.5606,
+     "brier": 0.433,
+     "confidently_wrong": 0.4394,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 69,
+     "accuracy": 0.4348,
+     "exact_accuracy": 0.4348,
+     "brier": 0.5352,
+     "confidently_wrong": 0.5652,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 200,
+     "accuracy": 0.995,
+     "exact_accuracy": 0.995,
+     "brier": 0.0054,
+     "confidently_wrong": 0.005,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 88,
+     "accuracy": 0.9886,
+     "exact_accuracy": 0.9886,
+     "brier": 0.012,
+     "confidently_wrong": 0.0114,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 112,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 70,
+     "accuracy": 0.9857,
+     "exact_accuracy": 0.9857,
+     "brier": 0.0143,
+     "confidently_wrong": 0.0143,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 55,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 75,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0009,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.99,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0003,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 53,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 77,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.974,
+     "brier": 0.0018,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.026,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 200,
+     "accuracy": 0.985,
+     "exact_accuracy": 0.985,
+     "brier": 0.0044,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 72,
+     "accuracy": 0.9861,
+     "exact_accuracy": 0.9861,
+     "brier": 0.004,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0139,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 66,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 62,
+     "accuracy": 0.9677,
+     "exact_accuracy": 0.9677,
+     "brier": 0.0092,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0323,
+     "unparsed": 0.0
+    }
+   },
+   "latticekg": {
+    "A": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 75,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 125,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 60,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 76,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 64,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 200,
+     "accuracy": 0.77,
+     "exact_accuracy": 0.46,
+     "brier": 0.1888,
+     "confidently_wrong": 0.065,
+     "said_possible": 0.465,
+     "unparsed": 0.01
+    },
+    "B onset given as month": {
+     "n": 62,
+     "accuracy": 0.9355,
+     "exact_accuracy": 0.7097,
+     "brier": 0.0904,
+     "confidently_wrong": 0.0161,
+     "said_possible": 0.2581,
+     "unparsed": 0.0161
+    },
+    "B onset given as quarter": {
+     "n": 42,
+     "accuracy": 0.8095,
+     "exact_accuracy": 0.4762,
+     "brier": 0.1621,
+     "confidently_wrong": 0.0476,
+     "said_possible": 0.4762,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 44,
+     "accuracy": 0.8182,
+     "exact_accuracy": 0.3636,
+     "brier": 0.1818,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.6364,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 52,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.2308,
+     "brier": 0.3338,
+     "confidently_wrong": 0.1923,
+     "said_possible": 0.5577,
+     "unparsed": 0.0192
+    },
+    "B items the lattice leaves open": {
+     "n": 86,
+     "accuracy": 0.5233,
+     "exact_accuracy": 0.0814,
+     "brier": 0.3347,
+     "confidently_wrong": 0.1395,
+     "said_possible": 0.7674,
+     "unparsed": 0.0116
+    },
+    "B items the lattice settles": {
+     "n": 114,
+     "accuracy": 0.9561,
+     "exact_accuracy": 0.7456,
+     "brier": 0.0788,
+     "confidently_wrong": 0.0088,
+     "said_possible": 0.2368,
+     "unparsed": 0.0088
+    },
+    "B paraphrase 0": {
+     "n": 65,
+     "accuracy": 0.7692,
+     "exact_accuracy": 0.4462,
+     "brier": 0.1834,
+     "confidently_wrong": 0.0615,
+     "said_possible": 0.4923,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 66,
+     "accuracy": 0.7727,
+     "exact_accuracy": 0.5,
+     "brier": 0.1502,
+     "confidently_wrong": 0.0152,
+     "said_possible": 0.4545,
+     "unparsed": 0.0303
+    },
+    "B paraphrase 2": {
+     "n": 69,
+     "accuracy": 0.7681,
+     "exact_accuracy": 0.4348,
+     "brier": 0.231,
+     "confidently_wrong": 0.1159,
+     "said_possible": 0.4493,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 88,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 112,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0006,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 55,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 75,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0007,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.995,
+     "brier": 0.0007,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0003,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 53,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 77,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.987,
+     "brier": 0.0013,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.013,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 200,
+     "accuracy": 0.995,
+     "exact_accuracy": 0.985,
+     "brier": 0.0025,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 72,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 66,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 62,
+     "accuracy": 0.9839,
+     "exact_accuracy": 0.9516,
+     "brier": 0.007,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0484,
+     "unparsed": 0.0
+    }
+   },
+   "plain_kg": {
+    "A": {
+     "n": 200,
+     "accuracy": 0.565,
+     "exact_accuracy": 0.395,
+     "brier": 0.3176,
+     "confidently_wrong": 0.24,
+     "said_possible": 0.36,
+     "unparsed": 0.005
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 75,
+     "accuracy": 0.1867,
+     "exact_accuracy": 0.1733,
+     "brier": 0.6254,
+     "confidently_wrong": 0.6,
+     "said_possible": 0.2133,
+     "unparsed": 0.0133
+    },
+    "A non-traps": {
+     "n": 125,
+     "accuracy": 0.792,
+     "exact_accuracy": 0.528,
+     "brier": 0.1329,
+     "confidently_wrong": 0.024,
+     "said_possible": 0.448,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 60,
+     "accuracy": 0.6,
+     "exact_accuracy": 0.5,
+     "brier": 0.2756,
+     "confidently_wrong": 0.2167,
+     "said_possible": 0.2667,
+     "unparsed": 0.0167
+    },
+    "A paraphrase 1": {
+     "n": 76,
+     "accuracy": 0.5132,
+     "exact_accuracy": 0.3421,
+     "brier": 0.3172,
+     "confidently_wrong": 0.2237,
+     "said_possible": 0.4342,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 64,
+     "accuracy": 0.5938,
+     "exact_accuracy": 0.3594,
+     "brier": 0.3574,
+     "confidently_wrong": 0.2812,
+     "said_possible": 0.3594,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 200,
+     "accuracy": 0.53,
+     "exact_accuracy": 0.53,
+     "brier": 0.4648,
+     "confidently_wrong": 0.47,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 62,
+     "accuracy": 0.629,
+     "exact_accuracy": 0.629,
+     "brier": 0.3663,
+     "confidently_wrong": 0.371,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 42,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.4902,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 44,
+     "accuracy": 0.4545,
+     "exact_accuracy": 0.4545,
+     "brier": 0.5376,
+     "confidently_wrong": 0.5455,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 52,
+     "accuracy": 0.5,
+     "exact_accuracy": 0.5,
+     "brier": 0.5,
+     "confidently_wrong": 0.5,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 86,
+     "accuracy": 0.3953,
+     "exact_accuracy": 0.3953,
+     "brier": 0.5986,
+     "confidently_wrong": 0.6047,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 114,
+     "accuracy": 0.6316,
+     "exact_accuracy": 0.6316,
+     "brier": 0.3638,
+     "confidently_wrong": 0.3684,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 65,
+     "accuracy": 0.6,
+     "exact_accuracy": 0.6,
+     "brier": 0.4,
+     "confidently_wrong": 0.4,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 66,
+     "accuracy": 0.5606,
+     "exact_accuracy": 0.5606,
+     "brier": 0.4391,
+     "confidently_wrong": 0.4394,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 69,
+     "accuracy": 0.4348,
+     "exact_accuracy": 0.4348,
+     "brier": 0.5503,
+     "confidently_wrong": 0.5652,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 200,
+     "accuracy": 0.585,
+     "exact_accuracy": 0.435,
+     "brier": 0.3449,
+     "confidently_wrong": 0.28,
+     "said_possible": 0.285,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 88,
+     "accuracy": 0.0568,
+     "exact_accuracy": 0.0455,
+     "brier": 0.703,
+     "confidently_wrong": 0.6364,
+     "said_possible": 0.3182,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 112,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.7411,
+     "brier": 0.0635,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.2589,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 70,
+     "accuracy": 0.4857,
+     "exact_accuracy": 0.3429,
+     "brier": 0.4427,
+     "confidently_wrong": 0.3857,
+     "said_possible": 0.2714,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 55,
+     "accuracy": 0.6909,
+     "exact_accuracy": 0.4727,
+     "brier": 0.2553,
+     "confidently_wrong": 0.1636,
+     "said_possible": 0.3636,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 75,
+     "accuracy": 0.6,
+     "exact_accuracy": 0.4933,
+     "brier": 0.3193,
+     "confidently_wrong": 0.2667,
+     "said_possible": 0.24,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.995,
+     "brier": 0.0006,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 53,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 77,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.987,
+     "brier": 0.0014,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.013,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.995,
+     "brier": 0.0012,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 72,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 66,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 62,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9839,
+     "brier": 0.0019,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0161,
+     "unparsed": 0.0
+    }
+   },
+   "text": {
+    "A": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 75,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0006,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 125,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0004,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 60,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 76,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 64,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 200,
+     "accuracy": 0.79,
+     "exact_accuracy": 0.42,
+     "brier": 0.1467,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.58,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 62,
+     "accuracy": 0.9839,
+     "exact_accuracy": 0.7903,
+     "brier": 0.0512,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.2097,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 42,
+     "accuracy": 0.881,
+     "exact_accuracy": 0.5476,
+     "brier": 0.1041,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.4524,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 44,
+     "accuracy": 0.8182,
+     "exact_accuracy": 0.2727,
+     "brier": 0.1838,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.7273,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 52,
+     "accuracy": 0.4615,
+     "exact_accuracy": 0.0,
+     "brier": 0.2635,
+     "confidently_wrong": 0.0,
+     "said_possible": 1.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 86,
+     "accuracy": 0.5349,
+     "exact_accuracy": 0.0116,
+     "brier": 0.2525,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.9884,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 114,
+     "accuracy": 0.9825,
+     "exact_accuracy": 0.7281,
+     "brier": 0.0669,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.2719,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 65,
+     "accuracy": 0.8,
+     "exact_accuracy": 0.3846,
+     "brier": 0.1501,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.6154,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 66,
+     "accuracy": 0.7576,
+     "exact_accuracy": 0.4242,
+     "brier": 0.1489,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.5758,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 69,
+     "accuracy": 0.8116,
+     "exact_accuracy": 0.4493,
+     "brier": 0.1413,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.5507,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 88,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0009,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 112,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 55,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 75,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 200,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.99,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.01,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 70,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 53,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 77,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.974,
+     "brier": 0.0018,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.026,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 200,
+     "accuracy": 0.995,
+     "exact_accuracy": 0.98,
+     "brier": 0.0024,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.02,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 72,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 66,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 62,
+     "accuracy": 0.9839,
+     "exact_accuracy": 0.9355,
+     "brier": 0.0072,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0645,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "qwen3-8b": {
+   "graphiti_ingest": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.666,
+     "exact_accuracy": 0.657,
+     "brier": 0.3132,
+     "confidently_wrong": 0.327,
+     "said_possible": 0.016,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.66,
+     "exact_accuracy": 0.66,
+     "brier": 0.31,
+     "confidently_wrong": 0.3225,
+     "said_possible": 0.0175,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.67,
+     "exact_accuracy": 0.655,
+     "brier": 0.3153,
+     "confidently_wrong": 0.33,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.7074,
+     "exact_accuracy": 0.7074,
+     "brier": 0.2791,
+     "confidently_wrong": 0.2898,
+     "said_possible": 0.0028,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.6395,
+     "exact_accuracy": 0.6113,
+     "brier": 0.3232,
+     "confidently_wrong": 0.3417,
+     "said_possible": 0.047,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.6474,
+     "exact_accuracy": 0.6474,
+     "brier": 0.34,
+     "confidently_wrong": 0.3526,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.521,
+     "exact_accuracy": 0.011,
+     "brier": 0.2493,
+     "confidently_wrong": 0.003,
+     "said_possible": 0.986,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.496,
+     "exact_accuracy": 0.012,
+     "brier": 0.247,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.988,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.548,
+     "exact_accuracy": 0.012,
+     "brier": 0.2496,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.984,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.528,
+     "exact_accuracy": 0.008,
+     "brier": 0.2506,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.988,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.512,
+     "exact_accuracy": 0.012,
+     "brier": 0.25,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.984,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5663,
+     "exact_accuracy": 0.0067,
+     "brier": 0.2515,
+     "confidently_wrong": 0.0045,
+     "said_possible": 0.9888,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.4847,
+     "exact_accuracy": 0.0144,
+     "brier": 0.2476,
+     "confidently_wrong": 0.0018,
+     "said_possible": 0.9838,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5385,
+     "exact_accuracy": 0.0192,
+     "brier": 0.2518,
+     "confidently_wrong": 0.0096,
+     "said_possible": 0.9712,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.5249,
+     "exact_accuracy": 0.0,
+     "brier": 0.25,
+     "confidently_wrong": 0.0,
+     "said_possible": 1.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.5014,
+     "exact_accuracy": 0.0144,
+     "brier": 0.2464,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.9856,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.513,
+     "exact_accuracy": 0.506,
+     "brier": 0.4684,
+     "confidently_wrong": 0.483,
+     "said_possible": 0.011,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.578,
+     "exact_accuracy": 0.578,
+     "brier": 0.4175,
+     "confidently_wrong": 0.414,
+     "said_possible": 0.008,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.448,
+     "exact_accuracy": 0.434,
+     "brier": 0.5193,
+     "confidently_wrong": 0.552,
+     "said_possible": 0.014,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.51,
+     "exact_accuracy": 0.49,
+     "brier": 0.4665,
+     "confidently_wrong": 0.4815,
+     "said_possible": 0.0285,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.492,
+     "exact_accuracy": 0.492,
+     "brier": 0.4948,
+     "confidently_wrong": 0.508,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.5357,
+     "exact_accuracy": 0.5357,
+     "brier": 0.4458,
+     "confidently_wrong": 0.4613,
+     "said_possible": 0.003,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.992,
+     "brier": 0.005,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.004,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 0.994,
+     "exact_accuracy": 0.988,
+     "brier": 0.0075,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.006,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9888,
+     "exact_accuracy": 0.9888,
+     "brier": 0.0071,
+     "confidently_wrong": 0.0056,
+     "said_possible": 0.0056,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0011,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0032,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "graphiti_receipt": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.821,
+     "exact_accuracy": 0.816,
+     "brier": 0.1557,
+     "confidently_wrong": 0.159,
+     "said_possible": 0.025,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.6475,
+     "exact_accuracy": 0.6475,
+     "brier": 0.2979,
+     "confidently_wrong": 0.3025,
+     "said_possible": 0.05,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.9367,
+     "exact_accuracy": 0.9283,
+     "brier": 0.0609,
+     "confidently_wrong": 0.0633,
+     "said_possible": 0.0083,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.8438,
+     "exact_accuracy": 0.8409,
+     "brier": 0.1494,
+     "confidently_wrong": 0.1562,
+     "said_possible": 0.0028,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.7774,
+     "exact_accuracy": 0.7649,
+     "brier": 0.1772,
+     "confidently_wrong": 0.1787,
+     "said_possible": 0.0564,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.8389,
+     "exact_accuracy": 0.8389,
+     "brier": 0.1416,
+     "confidently_wrong": 0.1429,
+     "said_possible": 0.0182,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.521,
+     "exact_accuracy": 0.044,
+     "brier": 0.2432,
+     "confidently_wrong": 0.006,
+     "said_possible": 0.95,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.496,
+     "exact_accuracy": 0.076,
+     "brier": 0.2364,
+     "confidently_wrong": 0.008,
+     "said_possible": 0.916,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.544,
+     "exact_accuracy": 0.032,
+     "brier": 0.2447,
+     "confidently_wrong": 0.004,
+     "said_possible": 0.964,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.532,
+     "exact_accuracy": 0.02,
+     "brier": 0.245,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.98,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.512,
+     "exact_accuracy": 0.048,
+     "brier": 0.2467,
+     "confidently_wrong": 0.012,
+     "said_possible": 0.94,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5663,
+     "exact_accuracy": 0.0337,
+     "brier": 0.2479,
+     "confidently_wrong": 0.009,
+     "said_possible": 0.9573,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.4847,
+     "exact_accuracy": 0.0523,
+     "brier": 0.2394,
+     "confidently_wrong": 0.0036,
+     "said_possible": 0.9441,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5417,
+     "exact_accuracy": 0.1154,
+     "brier": 0.2325,
+     "confidently_wrong": 0.016,
+     "said_possible": 0.8686,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.5249,
+     "exact_accuracy": 0.0,
+     "brier": 0.25,
+     "confidently_wrong": 0.0,
+     "said_possible": 1.0,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.4986,
+     "exact_accuracy": 0.0231,
+     "brier": 0.2462,
+     "confidently_wrong": 0.0029,
+     "said_possible": 0.9741,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.89,
+     "exact_accuracy": 0.89,
+     "brier": 0.0982,
+     "confidently_wrong": 0.099,
+     "said_possible": 0.011,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.87,
+     "exact_accuracy": 0.87,
+     "brier": 0.1159,
+     "confidently_wrong": 0.108,
+     "said_possible": 0.022,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.91,
+     "exact_accuracy": 0.91,
+     "brier": 0.0804,
+     "confidently_wrong": 0.09,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.9259,
+     "exact_accuracy": 0.9259,
+     "brier": 0.0532,
+     "confidently_wrong": 0.0456,
+     "said_possible": 0.0285,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.7827,
+     "exact_accuracy": 0.7827,
+     "brier": 0.205,
+     "confidently_wrong": 0.2173,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.9524,
+     "exact_accuracy": 0.9524,
+     "brier": 0.0457,
+     "confidently_wrong": 0.0446,
+     "said_possible": 0.003,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.998,
+     "brier": 0.0006,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.994,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.006,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.998,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9939,
+     "exact_accuracy": 0.9939,
+     "brier": 0.0044,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0061,
+     "unparsed": 0.0
+    }
+   },
+   "latticekg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.998,
+     "brier": 0.003,
+     "confidently_wrong": 0.002,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.9967,
+     "exact_accuracy": 0.9967,
+     "brier": 0.004,
+     "confidently_wrong": 0.0033,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.9937,
+     "exact_accuracy": 0.9937,
+     "brier": 0.0092,
+     "confidently_wrong": 0.0063,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.575,
+     "exact_accuracy": 0.435,
+     "brier": 0.2887,
+     "confidently_wrong": 0.22,
+     "said_possible": 0.345,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.552,
+     "exact_accuracy": 0.488,
+     "brier": 0.2891,
+     "confidently_wrong": 0.244,
+     "said_possible": 0.268,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.652,
+     "exact_accuracy": 0.484,
+     "brier": 0.2243,
+     "confidently_wrong": 0.144,
+     "said_possible": 0.372,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.576,
+     "exact_accuracy": 0.324,
+     "brier": 0.3082,
+     "confidently_wrong": 0.212,
+     "said_possible": 0.464,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.52,
+     "exact_accuracy": 0.444,
+     "brier": 0.3335,
+     "confidently_wrong": 0.28,
+     "said_possible": 0.276,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5708,
+     "exact_accuracy": 0.3528,
+     "brier": 0.3286,
+     "confidently_wrong": 0.2449,
+     "said_possible": 0.4022,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.5784,
+     "exact_accuracy": 0.5009,
+     "brier": 0.2568,
+     "confidently_wrong": 0.2,
+     "said_possible": 0.2991,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.5513,
+     "exact_accuracy": 0.4615,
+     "brier": 0.2932,
+     "confidently_wrong": 0.2404,
+     "said_possible": 0.2981,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.5308,
+     "exact_accuracy": 0.4721,
+     "brier": 0.3686,
+     "confidently_wrong": 0.349,
+     "said_possible": 0.1789,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.6398,
+     "exact_accuracy": 0.3746,
+     "brier": 0.2062,
+     "confidently_wrong": 0.0749,
+     "said_possible": 0.5504,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.953,
+     "exact_accuracy": 0.952,
+     "brier": 0.0436,
+     "confidently_wrong": 0.046,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.998,
+     "brier": 0.0036,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.908,
+     "exact_accuracy": 0.906,
+     "brier": 0.0837,
+     "confidently_wrong": 0.092,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9972,
+     "brier": 0.0033,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0028,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.853,
+     "exact_accuracy": 0.853,
+     "brier": 0.1316,
+     "confidently_wrong": 0.1438,
+     "said_possible": 0.0032,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.997,
+     "exact_accuracy": 0.997,
+     "brier": 0.0038,
+     "confidently_wrong": 0.003,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.998,
+     "brier": 0.0006,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9944,
+     "exact_accuracy": 0.9944,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0056,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0013,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0038,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "plain_kg": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.648,
+     "exact_accuracy": 0.626,
+     "brier": 0.3228,
+     "confidently_wrong": 0.321,
+     "said_possible": 0.053,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.4425,
+     "exact_accuracy": 0.4425,
+     "brier": 0.5044,
+     "confidently_wrong": 0.505,
+     "said_possible": 0.0525,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.785,
+     "exact_accuracy": 0.7483,
+     "brier": 0.2017,
+     "confidently_wrong": 0.1983,
+     "said_possible": 0.0533,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.6818,
+     "exact_accuracy": 0.6818,
+     "brier": 0.3114,
+     "confidently_wrong": 0.3182,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.6426,
+     "exact_accuracy": 0.5799,
+     "brier": 0.287,
+     "confidently_wrong": 0.2759,
+     "said_possible": 0.1442,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.617,
+     "exact_accuracy": 0.6109,
+     "brier": 0.3696,
+     "confidently_wrong": 0.3678,
+     "said_possible": 0.0213,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.624,
+     "exact_accuracy": 0.604,
+     "brier": 0.3316,
+     "confidently_wrong": 0.334,
+     "said_possible": 0.062,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.712,
+     "exact_accuracy": 0.704,
+     "brier": 0.2352,
+     "confidently_wrong": 0.24,
+     "said_possible": 0.056,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.66,
+     "exact_accuracy": 0.64,
+     "brier": 0.2736,
+     "confidently_wrong": 0.276,
+     "said_possible": 0.084,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.612,
+     "exact_accuracy": 0.56,
+     "brier": 0.3296,
+     "confidently_wrong": 0.332,
+     "said_possible": 0.108,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.512,
+     "exact_accuracy": 0.512,
+     "brier": 0.488,
+     "confidently_wrong": 0.488,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.5438,
+     "exact_accuracy": 0.5236,
+     "brier": 0.4382,
+     "confidently_wrong": 0.4449,
+     "said_possible": 0.0315,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.6883,
+     "exact_accuracy": 0.6685,
+     "brier": 0.2461,
+     "confidently_wrong": 0.245,
+     "said_possible": 0.0865,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.6314,
+     "exact_accuracy": 0.6282,
+     "brier": 0.341,
+     "confidently_wrong": 0.3622,
+     "said_possible": 0.0096,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.5894,
+     "exact_accuracy": 0.5894,
+     "brier": 0.3824,
+     "confidently_wrong": 0.4018,
+     "said_possible": 0.0088,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.6513,
+     "exact_accuracy": 0.5965,
+     "brier": 0.2732,
+     "confidently_wrong": 0.2421,
+     "said_possible": 0.1614,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.543,
+     "exact_accuracy": 0.543,
+     "brier": 0.4435,
+     "confidently_wrong": 0.457,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.344,
+     "exact_accuracy": 0.344,
+     "brier": 0.658,
+     "confidently_wrong": 0.656,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.742,
+     "exact_accuracy": 0.742,
+     "brier": 0.229,
+     "confidently_wrong": 0.258,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.5527,
+     "exact_accuracy": 0.5527,
+     "brier": 0.4475,
+     "confidently_wrong": 0.4473,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.508,
+     "exact_accuracy": 0.508,
+     "brier": 0.4486,
+     "confidently_wrong": 0.492,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.5655,
+     "exact_accuracy": 0.5655,
+     "brier": 0.4346,
+     "confidently_wrong": 0.4345,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.998,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0001,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0005,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9944,
+     "exact_accuracy": 0.9944,
+     "brier": 0.0018,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0056,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.998,
+     "brier": 0.0018,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0008,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 0.9939,
+     "exact_accuracy": 0.9939,
+     "brier": 0.0043,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0061,
+     "unparsed": 0.0
+    }
+   },
+   "text": {
+    "A": {
+     "n": 1000,
+     "accuracy": 0.858,
+     "exact_accuracy": 0.852,
+     "brier": 0.1173,
+     "confidently_wrong": 0.117,
+     "said_possible": 0.031,
+     "unparsed": 0.0
+    },
+    "A traps (reaction happened before t, reported after t)": {
+     "n": 400,
+     "accuracy": 0.77,
+     "exact_accuracy": 0.77,
+     "brier": 0.1739,
+     "confidently_wrong": 0.17,
+     "said_possible": 0.06,
+     "unparsed": 0.0
+    },
+    "A non-traps": {
+     "n": 600,
+     "accuracy": 0.9167,
+     "exact_accuracy": 0.9067,
+     "brier": 0.0795,
+     "confidently_wrong": 0.0817,
+     "said_possible": 0.0117,
+     "unparsed": 0.0
+    },
+    "A paraphrase 0": {
+     "n": 352,
+     "accuracy": 0.9119,
+     "exact_accuracy": 0.9119,
+     "brier": 0.082,
+     "confidently_wrong": 0.0881,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A paraphrase 1": {
+     "n": 319,
+     "accuracy": 0.8119,
+     "exact_accuracy": 0.7931,
+     "brier": 0.1294,
+     "confidently_wrong": 0.116,
+     "said_possible": 0.0909,
+     "unparsed": 0.0
+    },
+    "A paraphrase 2": {
+     "n": 329,
+     "accuracy": 0.845,
+     "exact_accuracy": 0.845,
+     "brier": 0.1432,
+     "confidently_wrong": 0.1489,
+     "said_possible": 0.0061,
+     "unparsed": 0.0
+    },
+    "B": {
+     "n": 1000,
+     "accuracy": 0.717,
+     "exact_accuracy": 0.582,
+     "brier": 0.2148,
+     "confidently_wrong": 0.166,
+     "said_possible": 0.252,
+     "unparsed": 0.0
+    },
+    "B onset given as month": {
+     "n": 250,
+     "accuracy": 0.772,
+     "exact_accuracy": 0.772,
+     "brier": 0.203,
+     "confidently_wrong": 0.22,
+     "said_possible": 0.008,
+     "unparsed": 0.0
+    },
+    "B onset given as quarter": {
+     "n": 250,
+     "accuracy": 0.772,
+     "exact_accuracy": 0.736,
+     "brier": 0.1879,
+     "confidently_wrong": 0.184,
+     "said_possible": 0.08,
+     "unparsed": 0.0
+    },
+    "B onset given as year": {
+     "n": 250,
+     "accuracy": 0.748,
+     "exact_accuracy": 0.736,
+     "brier": 0.2311,
+     "confidently_wrong": 0.248,
+     "said_possible": 0.016,
+     "unparsed": 0.0
+    },
+    "B onset given as relative": {
+     "n": 250,
+     "accuracy": 0.576,
+     "exact_accuracy": 0.084,
+     "brier": 0.237,
+     "confidently_wrong": 0.012,
+     "said_possible": 0.904,
+     "unparsed": 0.0
+    },
+    "B items the lattice leaves open": {
+     "n": 445,
+     "accuracy": 0.6045,
+     "exact_accuracy": 0.4022,
+     "brier": 0.2552,
+     "confidently_wrong": 0.1596,
+     "said_possible": 0.4382,
+     "unparsed": 0.0
+    },
+    "B items the lattice settles": {
+     "n": 555,
+     "accuracy": 0.8072,
+     "exact_accuracy": 0.7261,
+     "brier": 0.1823,
+     "confidently_wrong": 0.1712,
+     "said_possible": 0.1027,
+     "unparsed": 0.0
+    },
+    "B paraphrase 0": {
+     "n": 312,
+     "accuracy": 0.7179,
+     "exact_accuracy": 0.5385,
+     "brier": 0.2233,
+     "confidently_wrong": 0.1635,
+     "said_possible": 0.2981,
+     "unparsed": 0.0
+    },
+    "B paraphrase 1": {
+     "n": 341,
+     "accuracy": 0.6569,
+     "exact_accuracy": 0.5396,
+     "brier": 0.2498,
+     "confidently_wrong": 0.2023,
+     "said_possible": 0.2581,
+     "unparsed": 0.0
+    },
+    "B paraphrase 2": {
+     "n": 347,
+     "accuracy": 0.7752,
+     "exact_accuracy": 0.6628,
+     "brier": 0.1726,
+     "confidently_wrong": 0.1326,
+     "said_possible": 0.2046,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 1000,
+     "accuracy": 0.941,
+     "exact_accuracy": 0.941,
+     "brier": 0.0548,
+     "confidently_wrong": 0.059,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C before the death was reported (gold no)": {
+     "n": 500,
+     "accuracy": 0.99,
+     "exact_accuracy": 0.99,
+     "brier": 0.0124,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C after (gold yes)": {
+     "n": 500,
+     "accuracy": 0.892,
+     "exact_accuracy": 0.892,
+     "brier": 0.0972,
+     "confidently_wrong": 0.108,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 0": {
+     "n": 351,
+     "accuracy": 0.9687,
+     "exact_accuracy": 0.9687,
+     "brier": 0.0295,
+     "confidently_wrong": 0.0313,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 1": {
+     "n": 313,
+     "accuracy": 0.8946,
+     "exact_accuracy": 0.8946,
+     "brier": 0.0969,
+     "confidently_wrong": 0.1054,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C paraphrase 2": {
+     "n": 336,
+     "accuracy": 0.9554,
+     "exact_accuracy": 0.9554,
+     "brier": 0.042,
+     "confidently_wrong": 0.0446,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1": {
+     "n": 500,
+     "accuracy": 0.998,
+     "exact_accuracy": 0.996,
+     "brier": 0.0012,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.004,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 0": {
+     "n": 166,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.994,
+     "brier": 0.0018,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.006,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 1": {
+     "n": 155,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0003,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N1 paraphrase 2": {
+     "n": 179,
+     "accuracy": 0.9944,
+     "exact_accuracy": 0.9944,
+     "brier": 0.0015,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0056,
+     "unparsed": 0.0
+    },
+    "N2": {
+     "n": 500,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.998,
+     "brier": 0.0009,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.002,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 0": {
+     "n": 172,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0002,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 1": {
+     "n": 163,
+     "accuracy": 1.0,
+     "exact_accuracy": 1.0,
+     "brier": 0.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "N2 paraphrase 2": {
+     "n": 165,
+     "accuracy": 1.0,
+     "exact_accuracy": 0.9939,
+     "brier": 0.0026,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0061,
+     "unparsed": 0.0
+    }
+   }
+  }
+ }
+}

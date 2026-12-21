@@ -1,0 +1,15 @@
+{
+  "title": "LatticeKG: Temporal Reasoning over Biomedical Knowledge Graphs with Vague and Late-Reported Dates (code, ontology and question generators)",
+  "upload_type": "software",
+  "description": "Artifact for the IEEE AIxDKE 2027 paper. The OWL 2 DL ontology with its imports and the 14-triple OWL-Time repair, the SHACL shapes, the DatalogMTL rules, the lattice engine with its probability code, the FAERS download and cleaning pipeline, the question generators for QA-A, QA-B, QA-C and narrowing, the language-model prompts, vLLM settings and retrieval settings, and the result files behind the tables. No FAERS data is included; it is public from the FDA and the pipeline downloads it.",
+  "creators": [
+    {"name": "Kim, Yoohwan", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Jo, Juyeon", "affiliation": "University of Nevada, Las Vegas"}
+  ],
+  "keywords": ["temporal knowledge graph", "uncertain dates", "bitemporal", "pharmacovigilance", "FAERS", "ontology", "DatalogMTL", "large language models"],
+  "license": "mit",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "https://github.com/yxk14/latticekg", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

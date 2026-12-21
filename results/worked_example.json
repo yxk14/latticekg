@@ -1,0 +1,74 @@
+{
+  "query_time": "2022-12-31",
+  "positions": {
+    "f1": "(E,E)",
+    "f2": "(E,U)",
+    "f3": "(G,U)",
+    "f4": "(G,U)",
+    "f5": "(G,G)",
+    "f6": "(E,U)",
+    "f7": "(R,U)"
+  },
+  "LatticeKG": {
+    "as_of_removed": [
+      "f4"
+    ],
+    "Q1": {
+      "verdict": "TRUE",
+      "confidence_exact": 0.9,
+      "confidence_sampled": 0.89995
+    },
+    "Q2": {
+      "verdict": "TRUE",
+      "signal_real_p": 0.6
+    },
+    "Q3": {
+      "verdict": "POSSIBLE",
+      "p_exact_uniform": 0.45170454545454547,
+      "p_sampled": 0.45228,
+      "range": [
+        "2020-02-10",
+        "2022-12-31"
+      ],
+      "verify": "obtain lab result date"
+    },
+    "Q4_patient2": {
+      "verdict": "POSSIBLE",
+      "p_order": 0.5434782608695652,
+      "p_concordant": 0.4891304347826087
+    }
+  },
+  "date_stamp_baseline": {
+    "Q1": "yes",
+    "Q2": "no signal (refutation leaked)",
+    "Q3": "definitely after v2 (date forced to record date 2022-06-30)",
+    "Q4_patient2": "concordant, certain (failure forced to 2019-10-01)"
+  },
+  "static_baseline": {
+    "Q1": "ambiguous: D is both first-line and second-line",
+    "Q2": "no signal (refutation present, no notion of when it was learned)",
+    "Q3": "cannot answer (no time)",
+    "Q4_patient2": "cannot check order"
+  },
+  "refinement": {
+    "lab report 2021-09-14": {
+      "new_range": [
+        "2021-09-14",
+        "2021-09-14"
+      ],
+      "level": "E",
+      "Q3_verdict": "FALSE"
+    },
+    "clinic note 'early 2021'": {
+      "new_range": [
+        "2021-01-01",
+        "2021-04-30"
+      ],
+      "level": "G",
+      "Q3_verdict": "TRUE"
+    },
+    "source says '2019'": {
+      "result": "CONFLICT (empty intersection)"
+    }
+  }
+}

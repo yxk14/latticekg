@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Protégé import catalog: resolves imports to local files (run fetch_imports.sh first). -->
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri name="http://www.w3.org/2006/time" uri="imports/time.ttl"/>
+    <uri name="https://w3id.org/latticekg" uri="latticekg-core.ttl"/>
+</catalog>

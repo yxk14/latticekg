@@ -1,0 +1,42 @@
+@prefix lkg:     <https://w3id.org/latticekg#> .
+@prefix time:    <http://www.w3.org/2006/time#> .
+@prefix biolink: <https://w3id.org/biolink/vocab/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kl:      <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#> .
+@prefix at:      <https://w3id.org/biolink/vocab/AgentTypeEnum#> .
+@prefix RXNORM:  <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix ATC:     <http://purl.bioontology.org/ontology/ATC/> .
+@prefix MEDDRA:  <http://identifiers.org/meddra/> .
+
+# OWL cannot compare two date values, so ordering checks live in SHACL.
+lkg:BoundOrderShape a sh:NodeShape ; sh:targetClass lkg:EndpointBound ;
+    sh:property [ sh:path lkg:earliest ; sh:lessThanOrEquals lkg:latest ;
+                  sh:message "earliest must be <= latest (empty range = conflict between sources)" ] .
+
+lkg:IntervalOrderShape a sh:NodeShape ; sh:targetClass lkg:UncertainInterval ;
+    sh:sparql [ sh:message "start cannot be certainly after end" ;
+      sh:select """PREFIX lkg: <https://w3id.org/latticekg#>
+        SELECT $this WHERE { $this lkg:hasStartBound ?s ; lkg:hasEndBound ?e .
+                             ?s lkg:earliest ?se . ?e lkg:latest ?el . FILTER(?se > ?el) }""" ] .
+
+lkg:ExactShape a sh:NodeShape ; sh:targetClass lkg:EndpointBound ;
+    sh:sparql [ sh:message "an Exact bound must have earliest = latest" ;
+      sh:select """PREFIX lkg: <https://w3id.org/latticekg#>
+        SELECT $this WHERE { $this lkg:hasLevel lkg:Exact ; lkg:earliest ?a ; lkg:latest ?b . FILTER(?a != ?b) }""" ] .
+
+lkg:FactShape a sh:NodeShape ; sh:targetClass lkg:TemporalFact ;
+    sh:property [ sh:path lkg:recordedAt ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ;
+    sh:property [ sh:path biolink:knowledge_level ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( kl:knowledge_assertion kl:logical_entailment kl:prediction kl:statistical_association kl:text_co_occurrence kl:observation kl:not_provided ) ] ;
+    sh:property [ sh:path biolink:agent_type ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( at:manual_agent at:automated_agent at:data_analysis_pipeline at:computational_model at:text_mining_agent at:image_processing_agent at:manual_validation_of_automated_agent at:not_provided ) ] ;
+    sh:property [ sh:path biolink:temporal_interval_qualifier ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:pattern '^(|\\d{4}-\\d{2}-\\d{2}|\\d{4}|\\d{4}-(0[1-9]|1[0-2]|3[3-6])|\\[(\\d{4}-\\d{2}-\\d{2})?\\.\\.(\\d{4}-\\d{2}-\\d{2})?\\])/(|\\.\\.|\\d{4}-\\d{2}-\\d{2}|\\d{4}|\\d{4}-(0[1-9]|1[0-2]|3[3-6])|\\[(\\d{4}-\\d{2}-\\d{2})?\\.\\.(\\d{4}-\\d{2}-\\d{2})?\\])$' ;
+                  sh:message "temporal_interval_qualifier must be a LatticeKG EDTF interval (ISO 8601-2)" ] ;
+    sh:property [ sh:path lkg:confidence ; sh:minCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 1 ] .

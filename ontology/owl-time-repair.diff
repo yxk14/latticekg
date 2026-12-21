@@ -1,0 +1,29 @@
+# OWL-Time repair applied by ontology/validate.py:dl_safe so that HermiT accepts it as OWL 2 DL.
+# Source: https://raw.githubusercontent.com/w3c/sdw-time/main/rdf/time.ttl (ontology/imports/time.ttl)
+# 14 triples changed: 5 property-disjointness axioms dropped, 9 triples whose
+# datatype lies outside the OWL 2 datatype map rewritten to rdfs:Literal (- old, + new). Every term LatticeKG
+# uses is unchanged. Blank-node labels are arbitrary.
+
+- _:n38a4e89ea5ef4557a97d0f8ba174ceb0b1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#gDay> .
+- _:n38a4e89ea5ef4557a97d0f8ba174ceb0b2 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#gMonth> .
+- _:n38a4e89ea5ef4557a97d0f8ba174ceb0b3 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#gYear> .
+- <http://www.w3.org/2006/time> <http://purl.org/dc/terms/created> "2006-09-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+- <http://www.w3.org/2006/time> <http://purl.org/dc/terms/modified> "2025-08-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+- <http://www.w3.org/2006/time#disjoint> <http://www.w3.org/2002/07/owl#propertyDisjointWith> <http://www.w3.org/2006/time#notDisjoint> .
+- <http://www.w3.org/2006/time#hasInside> <http://www.w3.org/2002/07/owl#propertyDisjointWith> <http://www.w3.org/2006/time#equals> .
+- <http://www.w3.org/2006/time#hasXSDDuration> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#duration> .
+- <http://www.w3.org/2006/time#inXSDDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+- <http://www.w3.org/2006/time#inXSDgYear> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#gYear> .
+- <http://www.w3.org/2006/time#inXSDgYearMonth> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#gYearMonth> .
+- <http://www.w3.org/2006/time#intervalEquals> <http://www.w3.org/2002/07/owl#propertyDisjointWith> <http://www.w3.org/2006/time#intervalIn> .
+- <http://www.w3.org/2006/time#intervalIn> <http://www.w3.org/2002/07/owl#propertyDisjointWith> <http://www.w3.org/2006/time#intervalEquals> .
+- <http://www.w3.org/2006/time#notDisjoint> <http://www.w3.org/2002/07/owl#propertyDisjointWith> <http://www.w3.org/2006/time#disjoint> .
++ _:n38a4e89ea5ef4557a97d0f8ba174ceb0b1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2000/01/rdf-schema#Literal> .
++ _:n38a4e89ea5ef4557a97d0f8ba174ceb0b2 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2000/01/rdf-schema#Literal> .
++ _:n38a4e89ea5ef4557a97d0f8ba174ceb0b3 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2000/01/rdf-schema#Literal> .
++ <http://www.w3.org/2006/time> <http://purl.org/dc/terms/created> "2006-09-27" .
++ <http://www.w3.org/2006/time> <http://purl.org/dc/terms/modified> "2025-08-27" .
++ <http://www.w3.org/2006/time#hasXSDDuration> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
++ <http://www.w3.org/2006/time#inXSDDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
++ <http://www.w3.org/2006/time#inXSDgYear> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
++ <http://www.w3.org/2006/time#inXSDgYearMonth> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .

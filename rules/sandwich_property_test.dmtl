@@ -1,0 +1,6 @@
+% Negation-free program used for the randomised test of Proposition 3 (sandwich).
+% Extracted from engine/meteor_check.py; MeTeoR (meteor-reasoner 2.0.0) syntax.
+C(X):-A(X),Diamondminus[0,30]B(X)
+D(X):-Boxminus[0,10]C(X)
+E(X):-A(X),B(X)
+F(X):-Diamondminus[0,5]E(X)

@@ -1,0 +1,34 @@
+@prefix lkg:     <https://w3id.org/latticekg#> .
+@prefix time:    <http://www.w3.org/2006/time#> .
+@prefix biolink: <https://w3id.org/biolink/vocab/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kl:      <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#> .
+@prefix at:      <https://w3id.org/biolink/vocab/AgentTypeEnum#> .
+@prefix RXNORM:  <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix ATC:     <http://purl.bioontology.org/ontology/ATC/> .
+@prefix MEDDRA:  <http://identifiers.org/meddra/> .
+
+# Illustrative FAERS case with real drug identifiers (see build_ontology.faers_example).
+lkg:adalimumab a biolink:Drug ; rdfs:label "adalimumab" ; lkg:rxnormConcept RXNORM:327361 ; lkg:atcClass ATC:L04AB .
+lkg:pt_injection_site_pain a biolink:PhenotypicFeature ; rdfs:label "injection site pain" ; lkg:meddraPreferredTerm "Injection site pain" .
+lkg:case_demo a biolink:Case .
+lkg:rep_v1 a lkg:SafetyReport ; lkg:caseId "DEMO-1" ; lkg:reportVersion 1 ; lkg:fdaReceived "2023-05-02T00:00:00"^^xsd:dateTime .
+lkg:rep_v2 a lkg:SafetyReport ; lkg:caseId "DEMO-1" ; lkg:reportVersion 2 ; lkg:fdaReceived "2023-07-18T00:00:00"^^xsd:dateTime ; lkg:followUpOf lkg:rep_v1 .
+lkg:x1_s a lkg:EndpointBound ; lkg:hasLevel lkg:Exact ; lkg:earliest "2023-02-14T00:00:00"^^xsd:dateTime ; lkg:latest "2023-02-14T00:00:00"^^xsd:dateTime .
+lkg:x1_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:x1 a lkg:TreatmentEpisode ; lkg:hasValidTime lkg:x1_vt ; lkg:recordedAt "2023-05-02T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:observation ; biolink:agent_type at:manual_agent ; lkg:provenance "FAERS THER start_dt" ; biolink:temporal_interval_qualifier "2023-02-14/.." ; lkg:subjectEntity lkg:case_demo ; lkg:objectEntity lkg:adalimumab ; lkg:reportedIn lkg:rep_v1 .
+lkg:x1_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:x1_s ; lkg:hasEndBound lkg:x1_e ; lkg:openEnded true .
+lkg:x2_s a lkg:EndpointBound ; lkg:hasLevel lkg:Granular ; lkg:earliest "2023-03-01T00:00:00"^^xsd:dateTime ; lkg:latest "2023-03-31T00:00:00"^^xsd:dateTime ; lkg:hasGranularity time:unitMonth .
+lkg:x2_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:x2 a lkg:AdverseEventOccurrence ; lkg:hasValidTime lkg:x2_vt ; lkg:recordedAt "2023-05-02T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:observation ; biolink:agent_type at:manual_agent ; lkg:provenance "FAERS DEMO event_dt (month)" ; biolink:temporal_interval_qualifier "2023-03/" ; lkg:subjectEntity lkg:adalimumab ; lkg:objectEntity lkg:pt_injection_site_pain ; lkg:inCase lkg:case_demo ; lkg:reportedIn lkg:rep_v1 .
+lkg:x2_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:x2_s ; lkg:hasEndBound lkg:x2_e .
+lkg:x3_s a lkg:EndpointBound ; lkg:hasLevel lkg:Relative ; lkg:earliest "2023-03-01T00:00:00"^^xsd:dateTime ; lkg:latest "2023-07-18T00:00:00"^^xsd:dateTime ; lkg:anchoredAfter lkg:x2 .
+lkg:x3_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:x3 a lkg:FatalOutcome ; lkg:hasValidTime lkg:x3_vt ; lkg:recordedAt "2023-07-18T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:observation ; biolink:agent_type at:manual_agent ; lkg:provenance "FAERS OUTC DE (follow-up only)" ; biolink:temporal_interval_qualifier "[2023-03-01..2023-07-18]/" ; lkg:subjectEntity lkg:case_demo ; lkg:reportedIn lkg:rep_v2 .
+lkg:x3_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:x3_s ; lkg:hasEndBound lkg:x3_e .

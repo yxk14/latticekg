@@ -1,0 +1,18 @@
+{
+  "Q1_via_MeTeoR": {
+    "core_derives_Concordant_at_query_time": true,
+    "hull_derives": true,
+    "verdict": "TRUE (definite)",
+    "core_interval_days": [
+      2343,
+      2921
+    ]
+  },
+  "sandwich_property_test": {
+    "instances": 100,
+    "worlds_per_instance": 3,
+    "containment_checks": 2349,
+    "violations": 0,
+    "share_of_hull_points_left_POSSIBLE": 0.4
+  }
+}

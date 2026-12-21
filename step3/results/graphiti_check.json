@@ -1,0 +1,20 @@
+{
+ "cases": 60,
+ "episodes": 111,
+ "episode_failures": 2,
+ "edges": 814,
+ "edges_with_valid_at": 520,
+ "edges_invalidated": 26,
+ "edges_expired": 26,
+ "created_at_equals_loading_time_share": 1.0,
+ "reaction_edges_from_partial_dates": 120,
+ "of_which_valid_at_inside_reported_range": 83,
+ "of_which_valid_at_is_first_day": 67,
+ "note": "valid_at is one datetime by schema, so a month-only onset is always stored as a single day",
+ "as_of_fatal_questions": {
+  "n": 60,
+  "accuracy": 0.6833,
+  "accuracy_before_death_reported": 0.9667,
+  "accuracy_after": 0.4
+ }
+}

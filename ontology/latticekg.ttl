@@ -1,0 +1,684 @@
+@prefix at: <https://w3id.org/biolink/vocab/AgentTypeEnum#> .
+@prefix biolink: <https://w3id.org/biolink/vocab/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kl: <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#> .
+@prefix lkg: <https://w3id.org/latticekg#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+time:Instant a owl:Class .
+
+time:hasBeginning a owl:ObjectProperty .
+
+time:hasEnd a owl:ObjectProperty .
+
+time:intervalBefore a owl:ObjectProperty .
+
+time:unitDay a time:TemporalUnit .
+
+time:unitMonth a time:TemporalUnit .
+
+time:unitYear a time:TemporalUnit .
+
+biolink:CaseToPhenotypicFeatureAssociation a owl:Class ;
+    rdfs:subClassOf biolink:Association .
+
+biolink:Disease a owl:Class ;
+    rdfs:subClassOf biolink:DiseaseOrPhenotypicFeature .
+
+biolink:PhenotypicFeature a owl:Class ;
+    rdfs:subClassOf biolink:DiseaseOrPhenotypicFeature .
+
+biolink:has_adverse_event a owl:ObjectProperty ;
+    rdfs:domain biolink:ChemicalOrDrugOrTreatment ;
+    rdfs:range biolink:DiseaseOrPhenotypicFeature .
+
+biolink:temporal_interval_qualifier a owl:DatatypeProperty ;
+    rdfs:comment "Biolink: 'a constraint of a time interval placed upon the truth value of an association' (range: time type, a string). LatticeKG writes the fact's uncertain valid time here as an EDTF (ISO 8601-2) string, e.g. '2019-08/' or '[2019-08-03..2019-10-15]/'." ;
+    rdfs:domain biolink:Association ;
+    rdfs:range xsd:string .
+
+<https://w3id.org/latticekg> a owl:Ontology ;
+    rdfs:label "LatticeKG: temporal core and pharmacovigilance module" ;
+    dcterms:conformsTo <https://w3id.org/biolink/biolink-model> ;
+    dcterms:creator "Yoohwan Kim (University of Nevada, Las Vegas)" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Time-certainty lattice for biomedical knowledge graphs: uncertain validity intervals, bi-temporal facts and the 16 lattice positions. Biolink terms are referenced MIREOT-style (the Biolink OWL rendering is not OWL 2 DL); KGX exports conform to Biolink 4.4.6 and carry the lattice as an EDTF temporal_interval_qualifier." ;
+    owl:imports <http://www.w3.org/2006/time> ;
+    owl:versionIRI <https://w3id.org/latticekg/0.2> ;
+    owl:versionInfo "0.2 (2026-10-12)" .
+
+lkg:AdverseEventOccurrence a owl:Class ;
+    rdfs:comment "Drug D has adverse event R in a case; valid time starts at the reaction onset. Biolink predicate: biolink:has_adverse_event." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty lkg:subjectEntity ;
+            owl:someValuesFrom biolink:ChemicalOrDrugOrTreatment ],
+        [ a owl:Restriction ;
+            owl:onProperty lkg:objectEntity ;
+            owl:someValuesFrom biolink:DiseaseOrPhenotypicFeature ],
+        biolink:ChemicalOrDrugOrTreatmentAdverseEventAssociation,
+        lkg:TemporalFact ;
+    skos:note "KGX export: subject, predicate biolink:has_adverse_event, object, knowledge_level observation, agent_type manual_agent, temporal_interval_qualifier = EDTF of the valid time." .
+
+lkg:AdverseEventSignal a owl:Class ;
+    rdfs:subClassOf lkg:EvidenceClaim .
+
+lkg:EvidenceRefutation a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty lkg:refutes ;
+            owl:someValuesFrom lkg:EvidenceClaim ],
+        lkg:TemporalFact .
+
+lkg:FatalOutcome a owl:Class ;
+    rdfs:comment "The case died. Often known only from a follow-up version: valid time early, recorded time late." ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:FirstLineRecommendation a owl:Class ;
+    rdfs:subClassOf lkg:GuidelineRecommendation ;
+    owl:disjointWith lkg:SecondLineRecommendation .
+
+lkg:LabObservation a owl:Class ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:LabelRevision a owl:Class ;
+    rdfs:comment "A DailyMed label version; supersedes the previous version (an end event)." ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:SecondLineEpisode a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TreatmentEpisode [ a owl:Restriction ;
+                        owl:onProperty lkg:precededByFailure ;
+                        owl:someValuesFrom lkg:TreatmentFailure ] ) ] .
+
+lkg:atcClass a owl:ObjectProperty ;
+    rdfs:comment "WHO ATC class (ATC:<code>); the class hierarchy drives ontology gating and rare-drug borrowing." ;
+    rdfs:domain biolink:Drug .
+
+lkg:caseId a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lkg:SafetyReport ;
+    rdfs:range xsd:string .
+
+lkg:fdaReceived a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "FDA receipt date of this version. Facts stated in the report are recorded (lkg:recordedAt) at this time." ;
+    rdfs:domain lkg:SafetyReport ;
+    rdfs:range xsd:dateTime .
+
+lkg:followUpOf a owl:ObjectProperty ;
+    rdfs:domain lkg:SafetyReport ;
+    rdfs:range lkg:SafetyReport .
+
+lkg:inCase a owl:ObjectProperty ;
+    rdfs:range biolink:Case .
+
+lkg:meddraPreferredTerm a owl:DatatypeProperty ;
+    rdfs:comment "MedDRA preferred term as reported in FAERS. MedDRA codes (MEDDRA:<code>) need a MedDRA licence and are added with skos:exactMatch when available." ;
+    rdfs:domain biolink:DiseaseOrPhenotypicFeature ;
+    rdfs:range xsd:string .
+
+lkg:moreCertainThan a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:domain lkg:CertaintyLevel ;
+    rdfs:range lkg:CertaintyLevel .
+
+lkg:openEnded a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "true = still in force when last checked; the end is then bounded by the query time." ;
+    rdfs:domain lkg:UncertainInterval ;
+    rdfs:range xsd:boolean .
+
+lkg:provenance a owl:DatatypeProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range xsd:string .
+
+lkg:reportVersion a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lkg:SafetyReport ;
+    rdfs:range xsd:integer .
+
+lkg:reportedIn a owl:ObjectProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range lkg:SafetyReport .
+
+lkg:rxnormConcept a owl:ObjectProperty ;
+    rdfs:comment "RxNorm ingredient concept (RXNORM:<rxcui>)." ;
+    rdfs:domain biolink:Drug ;
+    rdfs:subPropertyOf skos:exactMatch .
+
+lkg:supersedes a owl:ObjectProperty ;
+    rdfs:comment "An end event: the superseded fact's validity ends where this one starts. Drives forgetting in the state model." ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range lkg:TemporalFact .
+
+lkg:unitQuarter a time:TemporalUnit .
+
+skos:exactMatch a owl:ObjectProperty .
+
+time:Interval a owl:Class .
+
+biolink:ChemicalOrDrugOrTreatmentAdverseEventAssociation a owl:Class ;
+    rdfs:subClassOf biolink:Association .
+
+biolink:DrugExposure a owl:Class .
+
+biolink:agent_type a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain biolink:Association ;
+    rdfs:range biolink:AgentTypeEnum .
+
+biolink:knowledge_level a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain biolink:Association ;
+    rdfs:range biolink:KnowledgeLevelEnum .
+
+biolink:object a owl:ObjectProperty ;
+    rdfs:domain biolink:Association ;
+    rdfs:range biolink:NamedThing .
+
+biolink:subject a owl:ObjectProperty ;
+    rdfs:domain biolink:Association ;
+    rdfs:range biolink:NamedThing .
+
+lkg:Pos_EE a owl:Class ;
+    rdfs:label "(E,E) start Exact, end Exact" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] ) ] ] ) ] .
+
+lkg:Pos_EG a owl:Class ;
+    rdfs:label "(E,G) start Exact, end Granular" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] ) ] ] ) ] .
+
+lkg:Pos_ER a owl:Class ;
+    rdfs:label "(E,R) start Exact, end Relative" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] ) ] ] ) ] .
+
+lkg:Pos_EU a owl:Class ;
+    rdfs:label "(E,U) start Exact, end Unknown" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] ) ] ] ) ] .
+
+lkg:Pos_GE a owl:Class ;
+    rdfs:label "(G,E) start Granular, end Exact" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] ) ] ] ) ] .
+
+lkg:Pos_GG a owl:Class ;
+    rdfs:label "(G,G) start Granular, end Granular" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] ) ] ] ) ] .
+
+lkg:Pos_GR a owl:Class ;
+    rdfs:label "(G,R) start Granular, end Relative" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] ) ] ] ) ] .
+
+lkg:Pos_GU a owl:Class ;
+    rdfs:label "(G,U) start Granular, end Unknown" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] ) ] ] ) ] .
+
+lkg:Pos_RE a owl:Class ;
+    rdfs:label "(R,E) start Relative, end Exact" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] ) ] ] ) ] .
+
+lkg:Pos_RG a owl:Class ;
+    rdfs:label "(R,G) start Relative, end Granular" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] ) ] ] ) ] .
+
+lkg:Pos_RR a owl:Class ;
+    rdfs:label "(R,R) start Relative, end Relative" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] ) ] ] ) ] .
+
+lkg:Pos_RU a owl:Class ;
+    rdfs:label "(R,U) start Relative, end Unknown" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] ) ] ] ) ] .
+
+lkg:Pos_UE a owl:Class ;
+    rdfs:label "(U,E) start Unknown, end Exact" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:ExactBound ] ) ] ] ) ] .
+
+lkg:Pos_UG a owl:Class ;
+    rdfs:label "(U,G) start Unknown, end Granular" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:GranularBound ] ) ] ] ) ] .
+
+lkg:Pos_UR a owl:Class ;
+    rdfs:label "(U,R) start Unknown, end Relative" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:RelativeBound ] ) ] ] ) ] .
+
+lkg:Pos_UU a owl:Class ;
+    rdfs:label "(U,U) start Unknown, end Unknown" ;
+    rdfs:subClassOf lkg:LatticePosition ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:TemporalFact [ a owl:Restriction ;
+                        owl:onProperty lkg:hasValidTime ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasStartBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] [ a owl:Restriction ;
+                                            owl:onProperty lkg:hasEndBound ;
+                                            owl:someValuesFrom lkg:UnknownBound ] ) ] ] ) ] .
+
+lkg:SecondLineRecommendation a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue true ;
+            owl:onProperty lkg:requiresPriorFailure ],
+        lkg:GuidelineRecommendation .
+
+lkg:anchoredAfter a owl:ObjectProperty ;
+    rdfs:comment "Relative bound: this endpoint is after the start of the anchor fact." ;
+    rdfs:domain lkg:EndpointBound ;
+    rdfs:range lkg:TemporalFact .
+
+lkg:anchoredBefore a owl:ObjectProperty ;
+    rdfs:domain lkg:EndpointBound ;
+    rdfs:range lkg:TemporalFact .
+
+lkg:confidence a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range [ a rdfs:Datatype ;
+            owl:onDatatype xsd:decimal ;
+            owl:withRestrictions ( [ xsd:minInclusive 0.0 ] [ xsd:maxInclusive 1.0 ] ) ] .
+
+lkg:earliest a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lkg:EndpointBound ;
+    rdfs:range xsd:dateTime .
+
+lkg:hasGranularity a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain lkg:EndpointBound ;
+    rdfs:range time:TemporalUnit .
+
+lkg:latest a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lkg:EndpointBound ;
+    rdfs:range xsd:dateTime .
+
+lkg:precededByFailure a owl:ObjectProperty ;
+    rdfs:domain lkg:TreatmentEpisode ;
+    rdfs:range lkg:TreatmentFailure .
+
+lkg:recordedAt a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Transaction time: when the fact entered the graph. Always exact. Used by the as-of cut." ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range xsd:dateTime .
+
+lkg:refutes a owl:ObjectProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range lkg:TemporalFact .
+
+lkg:requiresPriorFailure a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:range xsd:boolean .
+
+at:automated_agent a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:computational_model a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:data_analysis_pipeline a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:image_processing_agent a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:manual_agent a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:manual_validation_of_automated_agent a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:not_provided a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+at:text_mining_agent a owl:NamedIndividual,
+        biolink:AgentTypeEnum .
+
+biolink:InformationContentEntity a owl:Class ;
+    rdfs:subClassOf biolink:NamedThing .
+
+kl:knowledge_assertion a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+kl:logical_entailment a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+kl:not_provided a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+kl:observation a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+kl:prediction a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+kl:statistical_association a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+kl:text_co_occurrence a owl:NamedIndividual,
+        biolink:KnowledgeLevelEnum .
+
+lkg:EvidenceClaim a owl:Class ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:GuidelineRecommendation a owl:Class ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:TreatmentEpisode a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty lkg:subjectEntity ;
+            owl:someValuesFrom biolink:Case ],
+        [ a owl:Restriction ;
+            owl:onProperty lkg:objectEntity ;
+            owl:someValuesFrom biolink:Drug ],
+        lkg:TemporalFact ;
+    skos:closeMatch biolink:DrugExposure .
+
+lkg:TreatmentFailure a owl:Class ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:objectEntity a owl:ObjectProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:subPropertyOf biolink:object .
+
+lkg:subjectEntity a owl:ObjectProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:subPropertyOf biolink:subject .
+
+biolink:Case a owl:Class ;
+    rdfs:subClassOf biolink:NamedThing ;
+    skos:altLabel "patient" .
+
+biolink:Drug a owl:Class ;
+    rdfs:subClassOf biolink:ChemicalOrDrugOrTreatment .
+
+lkg:Exact a lkg:CertaintyLevel ;
+    lkg:moreCertainThan lkg:Granular .
+
+biolink:ChemicalOrDrugOrTreatment a owl:Class ;
+    rdfs:subClassOf biolink:NamedThing .
+
+lkg:Granular a lkg:CertaintyLevel ;
+    lkg:moreCertainThan lkg:Relative .
+
+lkg:Relative a lkg:CertaintyLevel ;
+    lkg:moreCertainThan lkg:Unknown .
+
+lkg:UncertainInterval a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:hasStartBound ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:hasEndBound ],
+        time:Interval .
+
+lkg:Unknown a lkg:CertaintyLevel .
+
+lkg:hasLevel a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain lkg:EndpointBound ;
+    rdfs:range lkg:CertaintyLevel .
+
+time:TemporalUnit a owl:Class .
+
+biolink:DiseaseOrPhenotypicFeature a owl:Class ;
+    rdfs:subClassOf biolink:NamedThing .
+
+biolink:NamedThing a owl:Class .
+
+lkg:SafetyReport a owl:Class ;
+    rdfs:comment "One version of an individual case safety report (FAERS primaryid). Versions of one case share lkg:caseId." ;
+    rdfs:subClassOf biolink:InformationContentEntity .
+
+lkg:CertaintyLevel a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( lkg:Unknown lkg:Relative lkg:Granular lkg:Exact ) ] .
+
+biolink:Association a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/biolink/biolink-model> .
+
+biolink:KnowledgeLevelEnum a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( kl:knowledge_assertion kl:logical_entailment kl:prediction kl:statistical_association kl:text_co_occurrence kl:observation kl:not_provided ) ] .
+
+biolink:AgentTypeEnum a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( at:manual_agent at:automated_agent at:data_analysis_pipeline at:computational_model at:text_mining_agent at:image_processing_agent at:manual_validation_of_automated_agent at:not_provided ) ] .
+
+lkg:ExactBound a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:earliest ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:latest ] ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:EndpointBound [ a owl:Restriction ;
+                        owl:hasValue lkg:Exact ;
+                        owl:onProperty lkg:hasLevel ] ) ] .
+
+lkg:GranularBound a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty lkg:hasGranularity ;
+            owl:someValuesFrom time:TemporalUnit ] ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:EndpointBound [ a owl:Restriction ;
+                        owl:hasValue lkg:Granular ;
+                        owl:onProperty lkg:hasLevel ] ) ] .
+
+lkg:RelativeBound a owl:Class ;
+    rdfs:subClassOf [ a owl:Class ;
+            owl:unionOf ( [ a owl:Restriction ;
+                        owl:onProperty lkg:anchoredAfter ;
+                        owl:someValuesFrom lkg:TemporalFact ] [ a owl:Restriction ;
+                        owl:onProperty lkg:anchoredBefore ;
+                        owl:someValuesFrom lkg:TemporalFact ] ) ] ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:EndpointBound [ a owl:Restriction ;
+                        owl:hasValue lkg:Relative ;
+                        owl:onProperty lkg:hasLevel ] ) ] .
+
+lkg:UnknownBound a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( lkg:EndpointBound [ a owl:Restriction ;
+                        owl:hasValue lkg:Unknown ;
+                        owl:onProperty lkg:hasLevel ] ) ] .
+
+lkg:EndpointBound a owl:Class ;
+    rdfs:comment "One endpoint of a validity interval, known to some certainty level, with optional earliest/latest bounds." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:hasLevel ] .
+
+lkg:LatticePosition a owl:Class ;
+    rdfs:subClassOf lkg:TemporalFact .
+
+lkg:hasEndBound a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain lkg:UncertainInterval ;
+    rdfs:range lkg:EndpointBound .
+
+lkg:hasStartBound a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain lkg:UncertainInterval ;
+    rdfs:range lkg:EndpointBound .
+
+lkg:hasValidTime a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain lkg:TemporalFact ;
+    rdfs:range lkg:UncertainInterval .
+
+lkg:TemporalFact a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty biolink:knowledge_level ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty biolink:agent_type ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:hasValidTime ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:recordedAt ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty lkg:confidence ],
+        biolink:Association .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( biolink:ChemicalOrDrugOrTreatment biolink:DiseaseOrPhenotypicFeature biolink:Case biolink:InformationContentEntity ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( lkg:Pos_UU lkg:Pos_UR lkg:Pos_UG lkg:Pos_UE lkg:Pos_RU lkg:Pos_RR lkg:Pos_RG lkg:Pos_RE lkg:Pos_GU lkg:Pos_GR lkg:Pos_GG lkg:Pos_GE lkg:Pos_EU lkg:Pos_ER lkg:Pos_EG lkg:Pos_EE ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( at:manual_agent at:automated_agent at:data_analysis_pipeline at:computational_model at:text_mining_agent at:image_processing_agent at:manual_validation_of_automated_agent at:not_provided ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( lkg:Unknown lkg:Relative lkg:Granular lkg:Exact ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( lkg:ExactBound lkg:GranularBound lkg:RelativeBound lkg:UnknownBound ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( kl:knowledge_assertion kl:logical_entailment kl:prediction kl:statistical_association kl:text_co_occurrence kl:observation kl:not_provided ) .
+

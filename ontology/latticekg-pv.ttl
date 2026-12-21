@@ -1,0 +1,88 @@
+@prefix lkg:     <https://w3id.org/latticekg#> .
+@prefix time:    <http://www.w3.org/2006/time#> .
+@prefix biolink: <https://w3id.org/biolink/vocab/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kl:      <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#> .
+@prefix at:      <https://w3id.org/biolink/vocab/AgentTypeEnum#> .
+@prefix RXNORM:  <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix ATC:     <http://purl.bioontology.org/ontology/ATC/> .
+@prefix MEDDRA:  <http://identifiers.org/meddra/> .
+
+<https://w3id.org/latticekg/pv> a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/latticekg/pv/0.2> ;
+    owl:imports <https://w3id.org/latticekg> ;
+    rdfs:label "LatticeKG pharmacovigilance module" ;
+    rdfs:comment "Domain module for drug safety (FAERS, DailyMed labels, guidelines). Entity classes are Biolink categories; drugs link to RxNorm and ATC, reactions to MedDRA preferred terms." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.2 (2026-10-12)" .
+
+# ---------- Biolink categories used here (MIREOT) ----------
+biolink:ChemicalOrDrugOrTreatment a owl:Class ; rdfs:subClassOf biolink:NamedThing .
+biolink:Drug a owl:Class ; rdfs:subClassOf biolink:ChemicalOrDrugOrTreatment .
+biolink:DiseaseOrPhenotypicFeature a owl:Class ; rdfs:subClassOf biolink:NamedThing .
+biolink:Disease a owl:Class ; rdfs:subClassOf biolink:DiseaseOrPhenotypicFeature .
+biolink:PhenotypicFeature a owl:Class ; rdfs:subClassOf biolink:DiseaseOrPhenotypicFeature .
+biolink:Case a owl:Class ; rdfs:subClassOf biolink:NamedThing ; skos:altLabel "patient" .
+biolink:DrugExposure a owl:Class .
+biolink:InformationContentEntity a owl:Class ; rdfs:subClassOf biolink:NamedThing .
+biolink:ChemicalOrDrugOrTreatmentAdverseEventAssociation a owl:Class ; rdfs:subClassOf biolink:Association .
+biolink:CaseToPhenotypicFeatureAssociation a owl:Class ; rdfs:subClassOf biolink:Association .
+biolink:has_adverse_event a owl:ObjectProperty ; rdfs:domain biolink:ChemicalOrDrugOrTreatment ; rdfs:range biolink:DiseaseOrPhenotypicFeature .
+[ a owl:AllDisjointClasses ; owl:members ( biolink:ChemicalOrDrugOrTreatment biolink:DiseaseOrPhenotypicFeature biolink:Case biolink:InformationContentEntity ) ] .
+
+# ---------- external identifiers ----------
+lkg:rxnormConcept a owl:ObjectProperty ; rdfs:subPropertyOf skos:exactMatch ; rdfs:domain biolink:Drug ;
+    rdfs:comment "RxNorm ingredient concept (RXNORM:<rxcui>)." .
+lkg:atcClass a owl:ObjectProperty ; rdfs:domain biolink:Drug ;
+    rdfs:comment "WHO ATC class (ATC:<code>); the class hierarchy drives ontology gating and rare-drug borrowing." .
+lkg:meddraPreferredTerm a owl:DatatypeProperty ; rdfs:domain biolink:DiseaseOrPhenotypicFeature ; rdfs:range xsd:string ;
+    rdfs:comment "MedDRA preferred term as reported in FAERS. MedDRA codes (MEDDRA:<code>) need a MedDRA licence and are added with skos:exactMatch when available." .
+skos:exactMatch a owl:ObjectProperty .
+
+# ---------- report provenance: FAERS case versions ----------
+lkg:SafetyReport a owl:Class ; rdfs:subClassOf biolink:InformationContentEntity ;
+    rdfs:comment "One version of an individual case safety report (FAERS primaryid). Versions of one case share lkg:caseId." .
+lkg:caseId a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain lkg:SafetyReport ; rdfs:range xsd:string .
+lkg:reportVersion a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain lkg:SafetyReport ; rdfs:range xsd:integer .
+lkg:fdaReceived a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain lkg:SafetyReport ; rdfs:range xsd:dateTime ;
+    rdfs:comment "FDA receipt date of this version. Facts stated in the report are recorded (lkg:recordedAt) at this time." .
+lkg:reportedIn a owl:ObjectProperty ; rdfs:domain lkg:TemporalFact ; rdfs:range lkg:SafetyReport .
+lkg:followUpOf a owl:ObjectProperty ; rdfs:domain lkg:SafetyReport ; rdfs:range lkg:SafetyReport .
+
+# ---------- temporal facts in pharmacovigilance ----------
+lkg:AdverseEventOccurrence a owl:Class ; rdfs:subClassOf lkg:TemporalFact , biolink:ChemicalOrDrugOrTreatmentAdverseEventAssociation ,
+    [ a owl:Restriction ; owl:onProperty lkg:subjectEntity ; owl:someValuesFrom biolink:ChemicalOrDrugOrTreatment ] ,
+    [ a owl:Restriction ; owl:onProperty lkg:objectEntity ; owl:someValuesFrom biolink:DiseaseOrPhenotypicFeature ] ;
+    rdfs:comment "Drug D has adverse event R in a case; valid time starts at the reaction onset. Biolink predicate: biolink:has_adverse_event." ;
+    skos:note "KGX export: subject, predicate biolink:has_adverse_event, object, knowledge_level observation, agent_type manual_agent, temporal_interval_qualifier = EDTF of the valid time." .
+lkg:inCase a owl:ObjectProperty ; rdfs:range biolink:Case .
+lkg:TreatmentEpisode a owl:Class ; rdfs:subClassOf lkg:TemporalFact ,
+    [ a owl:Restriction ; owl:onProperty lkg:subjectEntity ; owl:someValuesFrom biolink:Case ] ,
+    [ a owl:Restriction ; owl:onProperty lkg:objectEntity ; owl:someValuesFrom biolink:Drug ] ;
+    skos:closeMatch biolink:DrugExposure .
+lkg:FatalOutcome a owl:Class ; rdfs:subClassOf lkg:TemporalFact ;
+    rdfs:comment "The case died. Often known only from a follow-up version: valid time early, recorded time late." .
+lkg:LabelRevision a owl:Class ; rdfs:subClassOf lkg:TemporalFact ;
+    rdfs:comment "A DailyMed label version; supersedes the previous version (an end event)." .
+
+lkg:GuidelineRecommendation a owl:Class ; rdfs:subClassOf lkg:TemporalFact .
+lkg:FirstLineRecommendation  a owl:Class ; rdfs:subClassOf lkg:GuidelineRecommendation .
+lkg:SecondLineRecommendation a owl:Class ; rdfs:subClassOf lkg:GuidelineRecommendation ,
+    [ a owl:Restriction ; owl:onProperty lkg:requiresPriorFailure ; owl:hasValue true ] .
+lkg:FirstLineRecommendation owl:disjointWith lkg:SecondLineRecommendation .
+lkg:requiresPriorFailure a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:range xsd:boolean .
+lkg:TreatmentFailure a owl:Class ; rdfs:subClassOf lkg:TemporalFact .
+lkg:SecondLineEpisode a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( lkg:TreatmentEpisode
+    [ a owl:Restriction ; owl:onProperty lkg:precededByFailure ; owl:someValuesFrom lkg:TreatmentFailure ] ) ] .
+lkg:precededByFailure a owl:ObjectProperty ; rdfs:domain lkg:TreatmentEpisode ; rdfs:range lkg:TreatmentFailure .
+lkg:EvidenceClaim a owl:Class ; rdfs:subClassOf lkg:TemporalFact .
+lkg:AdverseEventSignal a owl:Class ; rdfs:subClassOf lkg:EvidenceClaim .
+lkg:EvidenceRefutation a owl:Class ; rdfs:subClassOf lkg:TemporalFact ,
+    [ a owl:Restriction ; owl:onProperty lkg:refutes ; owl:someValuesFrom lkg:EvidenceClaim ] .
+lkg:LabObservation a owl:Class ; rdfs:subClassOf lkg:TemporalFact .

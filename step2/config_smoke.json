@@ -1,0 +1,47 @@
+{
+ "quarters": {
+  "first": "2019Q1",
+  "last": "2023Q4"
+ },
+ "top_k_drugs": 30,
+ "max_reports_per_drug": 800,
+ "min_targets_rare_drug": 60,
+ "split": {
+  "train_until": "2021-12-31",
+  "calib_until": "2022-12-31"
+ },
+ "coarsen": {
+  "month": 0.4,
+  "quarter": 0.3,
+  "year": 0.15,
+  "relative": 0.15
+ },
+ "model": {
+  "state_dim": 32,
+  "hidden": 32,
+  "chunk": 128,
+  "epochs": 4,
+  "batch_drugs": 8,
+  "lr": 0.003,
+  "seeds": [
+   0
+  ]
+ },
+ "alpha": 0.1,
+ "qa": {
+  "n_signal_items": 2000,
+  "onset_window_days": 30
+ },
+ "download": {
+  "faers_page": "",
+  "dailymed": false,
+  "rxclass": false,
+  "retries": 1,
+  "timeout": 10
+ },
+ "export": {
+  "sample_cases": 200,
+  "max_cases": null,
+  "soft_slack_days": 22
+ }
+}

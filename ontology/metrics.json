@@ -1,0 +1,26 @@
+{
+  "triples": 1167,
+  "classes": 56,
+  "own_classes": 39,
+  "object_properties": 27,
+  "datatype_properties": 12,
+  "relationship_richness": 0.391,
+  "attribute_richness": 0.214,
+  "inheritance_richness": 0.75,
+  "class_instantiation_ratio": 0.357,
+  "property_instantiation_ratio": 0.769,
+  "individuals": 72,
+  "axioms_beyond_hierarchy (equivalences, disjointness, restrictions)": 100,
+  "interlinking: external vocabularies referenced": {
+    "ATC": 1,
+    "Dublin Core": 3,
+    "OWL-Time": 9,
+    "RxNorm": 1,
+    "SKOS": 4,
+    "biolink": 35
+  },
+  "interlinking: links from LatticeKG terms to external terms": 38,
+  "inconsistencies (HermiT)": 0,
+  "unsatisfiable_classes": 0,
+  "file_size_kb (latticekg.ttl)": 29.7
+}

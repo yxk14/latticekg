@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+work/
+work_smoke/
+logs/
+data/
+data_smoke/
+results_smoke/
+*.sqlite

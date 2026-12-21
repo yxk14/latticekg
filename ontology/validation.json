@@ -1,0 +1,54 @@
+{
+  "core_triples": 801,
+  "pv_triples": 147,
+  "abox_triples": 144,
+  "consistent": true,
+  "unsatisfiable_classes": [],
+  "classified_positions": {
+    "f1": [
+      "Pos_EE"
+    ],
+    "f2": [
+      "Pos_EU"
+    ],
+    "f3": [
+      "Pos_GU"
+    ],
+    "f4": [
+      "Pos_GU"
+    ],
+    "f5": [
+      "Pos_GG"
+    ],
+    "f6": [
+      "Pos_EU",
+      "SecondLineEpisode"
+    ],
+    "f7": [
+      "Pos_RU"
+    ],
+    "x1": [
+      "Pos_EU"
+    ],
+    "x2": [
+      "Pos_GU",
+      "ChemicalOrDrugOrTreatmentAdverseEventAssociation"
+    ],
+    "x3": [
+      "Pos_RU"
+    ]
+  },
+  "bad_abox_rejected": true,
+  "shacl_example_conforms": true,
+  "shacl_conflict_detected": true,
+  "shacl_conflict_message": [
+    "Message: earliest must be <= latest (empty range = conflict between sources)"
+  ],
+  "single_file_consistent": true,
+  "single_file_kb": 29.7,
+  "shacl_rejects_missing_agent_type": true,
+  "shacl_rejects_non_edtf_qualifier": true,
+  "edtf_round_trip": true,
+  "consistent_with_owl_time_imported": true,
+  "owl_time_triples_changed_for_dl": 14
+}

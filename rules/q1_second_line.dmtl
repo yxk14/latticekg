@@ -1,0 +1,5 @@
+% Worked-example Q1 (second-line concordance), run once on the CORE and once on the HULL dataset.
+% Extracted from engine/meteor_check.py; MeTeoR (meteor-reasoner 2.0.0) syntax.
+Eligible(P):-StartD(P),HasFailed(P)
+EligibleSince(P):-Diamondminus[0,10000]Eligible(P)
+Concordant(P):-OnDrug(P),SecondLine(D),EligibleSince(P)

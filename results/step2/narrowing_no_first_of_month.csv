@@ -1,0 +1,169 @@
+condition,method,subset,n,coverage,coverage_ci_lo,coverage_ci_hi,width_ratio,width_ratio_ci_lo,width_ratio_ci_hi,interval_score,interval_score_ci_lo,interval_score_ci_hi,mean_width_days
+all targets (original benchmark),recorded range,all,40471,0.9907,0.9897,0.9916,1.0,1.0,1.0,1.1077,1.0779,1.1427,176.3
+all targets (original benchmark),recorded range,rare drugs,7351,0.9868,0.9841,0.9893,1.0,1.0,1.0,1.2186,1.1048,1.377,141.8
+all targets (original benchmark),recorded range,common drugs,33120,0.9915,0.9905,0.9925,1.0,1.0,1.0,1.0831,1.0596,1.1076,184.0
+all targets (original benchmark),recorded range,month,16240,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,29.5
+all targets (original benchmark),recorded range,quarter,12059,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,90.3
+all targets (original benchmark),recorded range,year,5985,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,364.3
+all targets (original benchmark),recorded range,relative,6187,0.9389,0.9331,0.945,1.0,1.0,1.0,1.7048,1.5089,1.9596,547.8
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",all,40471,0.9907,0.9897,0.9916,0.8762,0.8739,0.8784,0.9839,0.953,1.0196,154.4
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",rare drugs,7351,0.9868,0.9841,0.9893,0.8289,0.8229,0.8354,1.0475,0.9329,1.2065,114.1
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",common drugs,33120,0.9915,0.9905,0.9925,0.8866,0.8841,0.889,0.9698,0.9457,0.9945,163.3
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",month,16240,1.0,1.0,1.0,0.9299,0.9271,0.9325,0.9299,0.9271,0.9325,27.4
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",quarter,12059,1.0,1.0,1.0,0.832,0.8272,0.8367,0.832,0.8272,0.8367,75.1
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",year,5985,1.0,1.0,1.0,0.6936,0.6855,0.7012,0.6936,0.6855,0.7012,252.7
+all targets (original benchmark),"axioms, hard 'after start' (+ report-date axiom)",relative,6187,0.9389,0.9331,0.945,0.9978,0.997,0.9985,1.7025,1.5072,1.9571,547.3
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",all,40471,0.9921,0.9912,0.9929,0.887,0.8847,0.8896,0.9735,0.9466,1.0049,154.9
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",rare drugs,7351,0.9887,0.9861,0.991,0.8482,0.8416,0.8551,1.0265,0.9267,1.1665,114.6
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",common drugs,33120,0.9928,0.9919,0.9937,0.8956,0.8929,0.8981,0.9617,0.9412,0.9824,163.8
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",month,16240,1.0,1.0,1.0,0.9299,0.9271,0.9325,0.9299,0.9271,0.9325,27.4
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",quarter,12059,1.0,1.0,1.0,0.832,0.8272,0.8367,0.832,0.8272,0.8367,75.1
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",year,5985,1.0,1.0,1.0,0.6936,0.6855,0.7012,0.6936,0.6855,0.7012,252.7
+all targets (original benchmark),"axioms, soft 'after start' (+ report-date axiom)",relative,6187,0.9481,0.9426,0.9538,1.0687,1.0641,1.0737,1.6345,1.4644,1.8585,550.3
+all targets (original benchmark),statistics everywhere (soft axioms),all,40471,0.9123,0.9093,0.915,0.6404,0.6368,0.6438,1.1171,1.0828,1.1594,98.9
+all targets (original benchmark),statistics everywhere (soft axioms),rare drugs,7351,0.884,0.8763,0.8917,0.5966,0.5885,0.6056,1.3436,1.2162,1.5087,65.6
+all targets (original benchmark),statistics everywhere (soft axioms),common drugs,33120,0.9186,0.9156,0.9215,0.6501,0.6461,0.6542,1.0669,1.0373,1.0981,106.3
+all targets (original benchmark),statistics everywhere (soft axioms),month,16240,0.9355,0.9316,0.939,0.7228,0.7178,0.7277,1.185,1.1532,1.2208,21.3
+all targets (original benchmark),statistics everywhere (soft axioms),quarter,12059,0.925,0.9203,0.9295,0.562,0.5563,0.5684,0.7735,0.7548,0.793,50.7
+all targets (original benchmark),statistics everywhere (soft axioms),year,5985,0.9028,0.8956,0.9108,0.3504,0.3424,0.3584,0.533,0.5026,0.5638,127.6
+all targets (original benchmark),statistics everywhere (soft axioms),relative,6187,0.8358,0.8269,0.8444,0.8572,0.8504,0.8641,2.1738,1.9714,2.4232,369.0
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,all,40471,0.9614,0.9595,0.9635,0.7644,0.7609,0.7678,0.929,0.9011,0.9619,130.0
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,rare drugs,7351,0.9501,0.9452,0.9551,0.7268,0.7185,0.7358,1.0166,0.9146,1.1595,89.2
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,common drugs,33120,0.9639,0.9618,0.9657,0.7728,0.769,0.7765,0.9096,0.8883,0.9313,139.0
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,month,16240,1.0,1.0,1.0,0.9299,0.9271,0.9325,0.9299,0.9271,0.9325,27.4
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,quarter,12059,0.9421,0.938,0.9464,0.5899,0.5844,0.5961,0.7635,0.7457,0.7824,53.2
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,year,5985,0.9094,0.9024,0.9171,0.3526,0.3445,0.3606,0.5309,0.5004,0.5617,128.4
+all targets (original benchmark),PRACTITIONER RULE: statistics only for wide granular ranges,relative,6187,0.9481,0.9426,0.9538,1.0687,1.0641,1.0737,1.6345,1.4644,1.8585,550.3
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",all,40471,0.9989,0.9985,0.9992,0.9593,0.953,0.9653,0.9647,0.9572,0.9726,157.9
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",rare drugs,7351,0.9985,0.9976,0.9993,0.9766,0.9564,0.9987,0.9874,0.9606,1.0198,117.6
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",common drugs,33120,0.9989,0.9986,0.9993,0.9554,0.9493,0.9615,0.9596,0.9524,0.9665,166.9
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",month,16240,1.0,1.0,1.0,0.9299,0.9271,0.9325,0.9299,0.9271,0.9325,27.4
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",quarter,12059,1.0,1.0,1.0,0.832,0.8272,0.8367,0.832,0.8272,0.8367,75.1
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",year,5985,1.0,1.0,1.0,0.6936,0.6855,0.7012,0.6936,0.6855,0.7012,252.7
+all targets (original benchmark),"axioms, soft 'after start', slack from calibration split",relative,6187,0.9926,0.9903,0.9945,1.5415,1.5065,1.5804,1.5766,1.5321,1.6295,570.3
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",all,40471,0.9682,0.9665,0.97,0.8367,0.8301,0.8436,0.9202,0.9097,0.9307,133.0
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",rare drugs,7351,0.9599,0.9556,0.9642,0.8552,0.834,0.8781,0.9774,0.9456,1.0171,92.2
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",common drugs,33120,0.9701,0.9681,0.9718,0.8326,0.8258,0.8394,0.9075,0.8966,0.9175,142.1
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",month,16240,1.0,1.0,1.0,0.9299,0.9271,0.9325,0.9299,0.9271,0.9325,27.4
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",quarter,12059,0.9421,0.938,0.9464,0.5899,0.5844,0.5961,0.7635,0.7457,0.7824,53.2
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",year,5985,0.9094,0.9024,0.9171,0.3526,0.3445,0.3606,0.5309,0.5004,0.5617,128.4
+all targets (original benchmark),"PRACTITIONER RULE, slack from calibration split",relative,6187,0.9926,0.9903,0.9945,1.5415,1.5065,1.5804,1.5766,1.5321,1.6295,570.3
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",all,40471,0.9614,0.9595,0.9635,0.7644,0.7609,0.7678,0.929,0.9011,0.9619,130.0
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",rare drugs,7351,0.9501,0.9452,0.9551,0.7268,0.7185,0.7358,1.0166,0.9146,1.1595,89.2
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",common drugs,33120,0.9639,0.9618,0.9657,0.7728,0.769,0.7765,0.9096,0.8883,0.9313,139.0
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",month,16240,1.0,1.0,1.0,0.9299,0.9271,0.9325,0.9299,0.9271,0.9325,27.4
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",quarter,12059,0.9421,0.938,0.9464,0.5899,0.5844,0.5961,0.7635,0.7457,0.7824,53.2
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",year,5985,0.9094,0.9024,0.9171,0.3526,0.3445,0.3606,0.5309,0.5004,0.5617,128.4
+all targets (original benchmark),"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",relative,6187,0.9481,0.9426,0.9538,1.0687,1.0641,1.0737,1.6345,1.4644,1.8585,550.3
+no first-of-month onsets,recorded range,all,31378,0.9989,0.9985,0.9992,1.0,1.0,1.0,1.0283,1.0024,1.0677,167.5
+no first-of-month onsets,recorded range,rare drugs,5317,0.9992,0.9983,0.9998,1.0,1.0,1.0,1.0983,1.0001,1.2943,135.9
+no first-of-month onsets,recorded range,common drugs,26061,0.9988,0.9984,0.9992,1.0,1.0,1.0,1.014,1.0019,1.0334,173.9
+no first-of-month onsets,recorded range,month,12504,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,29.4
+no first-of-month onsets,recorded range,quarter,9413,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,90.3
+no first-of-month onsets,recorded range,year,4692,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,364.3
+no first-of-month onsets,recorded range,relative,4769,0.9927,0.9901,0.995,1.0,1.0,1.0,1.1864,1.0148,1.4496,488.1
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",all,31378,0.9989,0.9985,0.9992,0.8709,0.868,0.8737,0.8992,0.8733,0.9384,144.8
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",rare drugs,5317,0.9992,0.9983,0.9998,0.8126,0.8053,0.8199,0.9109,0.8075,1.1121,106.5
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",common drugs,26061,0.9988,0.9984,0.9992,0.8828,0.8801,0.8854,0.8968,0.8837,0.9164,152.6
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",month,12504,1.0,1.0,1.0,0.9265,0.9234,0.9296,0.9265,0.9234,0.9296,27.3
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",quarter,9413,1.0,1.0,1.0,0.8236,0.8184,0.8288,0.8236,0.8184,0.8288,74.4
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",year,4692,1.0,1.0,1.0,0.6889,0.68,0.6978,0.6889,0.68,0.6978,251.0
+no first-of-month onsets,"axioms, hard 'after start' (+ report-date axiom)",relative,4769,0.9927,0.9901,0.995,0.9974,0.9964,0.9982,1.1838,1.0123,1.447,487.5
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",all,31378,0.9989,0.9985,0.9992,0.8709,0.868,0.8737,0.8992,0.8733,0.9384,144.8
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",rare drugs,5317,0.9992,0.9983,0.9998,0.8126,0.8053,0.8199,0.9109,0.8075,1.1121,106.5
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",common drugs,26061,0.9988,0.9984,0.9992,0.8828,0.8801,0.8854,0.8968,0.8837,0.9164,152.6
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",month,12504,1.0,1.0,1.0,0.9265,0.9234,0.9296,0.9265,0.9234,0.9296,27.3
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",quarter,9413,1.0,1.0,1.0,0.8236,0.8184,0.8288,0.8236,0.8184,0.8288,74.4
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",year,4692,1.0,1.0,1.0,0.6889,0.68,0.6978,0.6889,0.68,0.6978,251.0
+no first-of-month onsets,"axioms, soft 'after start' (+ report-date axiom)",relative,4769,0.9927,0.9901,0.995,0.9974,0.9964,0.9982,1.1838,1.0123,1.447,487.5
+no first-of-month onsets,statistics everywhere (soft axioms),all,31378,0.9617,0.9596,0.9639,0.6081,0.6038,0.6122,0.7919,0.7622,0.8327,89.2
+no first-of-month onsets,statistics everywhere (soft axioms),rare drugs,5317,0.9605,0.9554,0.9654,0.5513,0.5416,0.5606,0.8545,0.7301,1.0691,56.9
+no first-of-month onsets,statistics everywhere (soft axioms),common drugs,26061,0.9619,0.9596,0.9642,0.6197,0.6154,0.6242,0.7791,0.7589,0.8024,95.8
+no first-of-month onsets,statistics everywhere (soft axioms),month,12504,0.9822,0.9798,0.9845,0.6844,0.6785,0.69,0.7371,0.7261,0.7488,20.1
+no first-of-month onsets,statistics everywhere (soft axioms),quarter,9413,0.9723,0.9693,0.9756,0.5241,0.5175,0.5312,0.6083,0.5917,0.6263,47.3
+no first-of-month onsets,statistics everywhere (soft axioms),year,4692,0.9535,0.948,0.9599,0.3233,0.3152,0.3322,0.4626,0.4325,0.4952,117.8
+no first-of-month onsets,statistics everywhere (soft axioms),relative,4769,0.8947,0.8857,0.9031,0.8541,0.8459,0.8617,1.6215,1.4382,1.8891,324.6
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,all,31378,0.9765,0.9748,0.9782,0.6299,0.6256,0.6342,0.7253,0.6966,0.7655,113.9
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,rare drugs,5317,0.9761,0.9722,0.9803,0.5659,0.5561,0.5755,0.7492,0.6337,0.9556,73.8
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,common drugs,26061,0.9766,0.9748,0.9784,0.6429,0.6388,0.6475,0.7205,0.7033,0.742,122.1
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,month,12504,0.9822,0.9798,0.9845,0.6844,0.6785,0.69,0.7371,0.7261,0.7488,20.1
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,quarter,9413,0.9723,0.9693,0.9756,0.5241,0.5175,0.5312,0.6083,0.5917,0.6263,47.3
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,year,4692,0.9535,0.948,0.9599,0.3233,0.3152,0.3322,0.4626,0.4325,0.4952,117.8
+no first-of-month onsets,PRACTITIONER RULE: statistics only for wide granular ranges,relative,4769,0.9927,0.9901,0.995,0.9974,0.9964,0.9982,1.1838,1.0123,1.447,487.5
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",all,31378,0.9989,0.9985,0.9992,0.8709,0.868,0.8737,0.8992,0.8733,0.9384,144.8
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",rare drugs,5317,0.9992,0.9983,0.9998,0.8126,0.8053,0.8199,0.9109,0.8075,1.1121,106.5
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",common drugs,26061,0.9988,0.9984,0.9992,0.8828,0.8801,0.8854,0.8968,0.8837,0.9164,152.6
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",month,12504,1.0,1.0,1.0,0.9265,0.9234,0.9296,0.9265,0.9234,0.9296,27.3
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",quarter,9413,1.0,1.0,1.0,0.8236,0.8184,0.8288,0.8236,0.8184,0.8288,74.4
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",year,4692,1.0,1.0,1.0,0.6889,0.68,0.6978,0.6889,0.68,0.6978,251.0
+no first-of-month onsets,"axioms, soft 'after start', slack from calibration split",relative,4769,0.9927,0.9901,0.995,0.9974,0.9964,0.9982,1.1838,1.0123,1.447,487.5
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",all,31378,0.9765,0.9748,0.9782,0.6299,0.6256,0.6342,0.7253,0.6966,0.7655,113.9
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",rare drugs,5317,0.9761,0.9722,0.9803,0.5659,0.5561,0.5755,0.7492,0.6337,0.9556,73.8
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",common drugs,26061,0.9766,0.9748,0.9784,0.6429,0.6388,0.6475,0.7205,0.7033,0.742,122.1
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",month,12504,0.9822,0.9798,0.9845,0.6844,0.6785,0.69,0.7371,0.7261,0.7488,20.1
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",quarter,9413,0.9723,0.9693,0.9756,0.5241,0.5175,0.5312,0.6083,0.5917,0.6263,47.3
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",year,4692,0.9535,0.948,0.9599,0.3233,0.3152,0.3322,0.4626,0.4325,0.4952,117.8
+no first-of-month onsets,"PRACTITIONER RULE, slack from calibration split",relative,4769,0.9927,0.9901,0.995,0.9974,0.9964,0.9982,1.1838,1.0123,1.447,487.5
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",all,31378,0.9765,0.9748,0.9782,0.6299,0.6256,0.6342,0.7253,0.6966,0.7655,113.9
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",rare drugs,5317,0.9761,0.9722,0.9803,0.5659,0.5561,0.5755,0.7492,0.6337,0.9556,73.8
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",common drugs,26061,0.9766,0.9748,0.9784,0.6429,0.6388,0.6475,0.7205,0.7033,0.742,122.1
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",month,12504,0.9822,0.9798,0.9845,0.6844,0.6785,0.69,0.7371,0.7261,0.7488,20.1
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",quarter,9413,0.9723,0.9693,0.9756,0.5241,0.5175,0.5312,0.6083,0.5917,0.6263,47.3
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",year,4692,0.9535,0.948,0.9599,0.3233,0.3152,0.3322,0.4626,0.4325,0.4952,117.8
+no first-of-month onsets,"PRACTITIONER RULE (final pick, as rule_ranges.pkl)",relative,4769,0.9927,0.9901,0.995,0.9974,0.9964,0.9982,1.1838,1.0123,1.447,487.5
+"no first-of-month onsets, coarsening redrawn",recorded range,all,31375,0.9986,0.9982,0.999,1.0,1.0,1.0,1.0149,1.0026,1.0372,164.2
+"no first-of-month onsets, coarsening redrawn",recorded range,rare drugs,5314,0.9992,0.9985,0.9998,1.0,1.0,1.0,1.0051,1.0,1.0145,132.9
+"no first-of-month onsets, coarsening redrawn",recorded range,common drugs,26061,0.9984,0.9979,0.9988,1.0,1.0,1.0,1.0169,1.0026,1.0484,170.6
+"no first-of-month onsets, coarsening redrawn",recorded range,month,12572,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,29.4
+"no first-of-month onsets, coarsening redrawn",recorded range,quarter,9377,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,90.3
+"no first-of-month onsets, coarsening redrawn",recorded range,year,4737,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,364.3
+"no first-of-month onsets, coarsening redrawn",recorded range,relative,4689,0.9904,0.9874,0.9927,1.0,1.0,1.0,1.0997,1.019,1.2478,471.1
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",all,31375,0.9986,0.9982,0.999,0.87,0.8673,0.8728,0.8849,0.8717,0.908,141.2
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",rare drugs,5314,0.9992,0.9985,0.9998,0.8077,0.8007,0.8154,0.8129,0.8035,0.8262,102.1
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",common drugs,26061,0.9984,0.9979,0.9988,0.8827,0.8799,0.8853,0.8995,0.8845,0.9282,149.2
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",month,12572,1.0,1.0,1.0,0.9252,0.9222,0.9285,0.9252,0.9222,0.9285,27.2
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",quarter,9377,1.0,1.0,1.0,0.825,0.8199,0.8303,0.825,0.8199,0.8303,74.5
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",year,4737,1.0,1.0,1.0,0.6866,0.6783,0.6955,0.6866,0.6783,0.6955,250.1
+"no first-of-month onsets, coarsening redrawn","axioms, hard 'after start' (+ report-date axiom)",relative,4689,0.9904,0.9874,0.9927,0.9972,0.9961,0.9982,1.0968,1.0162,1.2444,470.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",all,31375,0.9986,0.9982,0.999,0.87,0.8673,0.8728,0.8849,0.8717,0.908,141.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",rare drugs,5314,0.9992,0.9985,0.9998,0.8077,0.8007,0.8154,0.8129,0.8035,0.8262,102.1
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",common drugs,26061,0.9984,0.9979,0.9988,0.8827,0.8799,0.8853,0.8995,0.8845,0.9282,149.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",month,12572,1.0,1.0,1.0,0.9252,0.9222,0.9285,0.9252,0.9222,0.9285,27.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",quarter,9377,1.0,1.0,1.0,0.825,0.8199,0.8303,0.825,0.8199,0.8303,74.5
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",year,4737,1.0,1.0,1.0,0.6866,0.6783,0.6955,0.6866,0.6783,0.6955,250.1
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start' (+ report-date axiom)",relative,4689,0.9904,0.9874,0.9927,0.9972,0.9961,0.9982,1.0968,1.0162,1.2444,470.2
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),all,31375,0.9622,0.9601,0.9644,0.6085,0.6047,0.6125,0.7727,0.7525,0.7992,86.8
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),rare drugs,5314,0.9586,0.953,0.9635,0.5472,0.5376,0.5566,0.7463,0.7109,0.7852,56.2
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),common drugs,26061,0.963,0.9607,0.965,0.621,0.6166,0.6249,0.7781,0.7563,0.8129,93.0
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),month,12572,0.9831,0.9808,0.9853,0.6849,0.6792,0.6906,0.7357,0.7248,0.7484,20.2
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),quarter,9377,0.9732,0.9701,0.9763,0.5305,0.5237,0.5375,0.6133,0.5957,0.6315,47.9
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),year,4737,0.958,0.9521,0.9637,0.3223,0.314,0.3312,0.4419,0.4142,0.4745,117.4
+"no first-of-month onsets, coarsening redrawn",statistics everywhere (soft axioms),relative,4689,0.8887,0.8797,0.8978,0.8489,0.8407,0.8569,1.5252,1.4066,1.6952,312.4
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,all,31375,0.9774,0.9758,0.979,0.6306,0.6268,0.6346,0.7087,0.6912,0.7338,110.4
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,rare drugs,5314,0.9774,0.9735,0.9812,0.5626,0.5529,0.5721,0.6411,0.6191,0.6656,70.1
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,common drugs,26061,0.9774,0.9756,0.9791,0.6445,0.6401,0.6485,0.7225,0.7037,0.757,118.6
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,month,12572,0.9831,0.9808,0.9853,0.6849,0.6792,0.6906,0.7357,0.7248,0.7484,20.2
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,quarter,9377,0.9732,0.9701,0.9763,0.5305,0.5237,0.5375,0.6133,0.5957,0.6315,47.9
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,year,4737,0.958,0.9521,0.9637,0.3223,0.314,0.3312,0.4419,0.4142,0.4745,117.4
+"no first-of-month onsets, coarsening redrawn",PRACTITIONER RULE: statistics only for wide granular ranges,relative,4689,0.9904,0.9874,0.9927,0.9972,0.9961,0.9982,1.0968,1.0162,1.2444,470.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",all,31375,0.9986,0.9982,0.999,0.87,0.8673,0.8728,0.8849,0.8717,0.908,141.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",rare drugs,5314,0.9992,0.9985,0.9998,0.8077,0.8007,0.8154,0.8129,0.8035,0.8262,102.1
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",common drugs,26061,0.9984,0.9979,0.9988,0.8827,0.8799,0.8853,0.8995,0.8845,0.9282,149.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",month,12572,1.0,1.0,1.0,0.9252,0.9222,0.9285,0.9252,0.9222,0.9285,27.2
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",quarter,9377,1.0,1.0,1.0,0.825,0.8199,0.8303,0.825,0.8199,0.8303,74.5
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",year,4737,1.0,1.0,1.0,0.6866,0.6783,0.6955,0.6866,0.6783,0.6955,250.1
+"no first-of-month onsets, coarsening redrawn","axioms, soft 'after start', slack from calibration split",relative,4689,0.9904,0.9874,0.9927,0.9972,0.9961,0.9982,1.0968,1.0162,1.2444,470.2
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",all,31375,0.9774,0.9758,0.979,0.6306,0.6268,0.6346,0.7087,0.6912,0.7338,110.4
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",rare drugs,5314,0.9774,0.9735,0.9812,0.5626,0.5529,0.5721,0.6411,0.6191,0.6656,70.1
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",common drugs,26061,0.9774,0.9756,0.9791,0.6445,0.6401,0.6485,0.7225,0.7037,0.757,118.6
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",month,12572,0.9831,0.9808,0.9853,0.6849,0.6792,0.6906,0.7357,0.7248,0.7484,20.2
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",quarter,9377,0.9732,0.9701,0.9763,0.5305,0.5237,0.5375,0.6133,0.5957,0.6315,47.9
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",year,4737,0.958,0.9521,0.9637,0.3223,0.314,0.3312,0.4419,0.4142,0.4745,117.4
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE, slack from calibration split",relative,4689,0.9904,0.9874,0.9927,0.9972,0.9961,0.9982,1.0968,1.0162,1.2444,470.2
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",all,31375,0.9774,0.9758,0.979,0.6306,0.6268,0.6346,0.7087,0.6912,0.7338,110.4
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",rare drugs,5314,0.9774,0.9735,0.9812,0.5626,0.5529,0.5721,0.6411,0.6191,0.6656,70.1
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",common drugs,26061,0.9774,0.9756,0.9791,0.6445,0.6401,0.6485,0.7225,0.7037,0.757,118.6
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",month,12572,0.9831,0.9808,0.9853,0.6849,0.6792,0.6906,0.7357,0.7248,0.7484,20.2
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",quarter,9377,0.9732,0.9701,0.9763,0.5305,0.5237,0.5375,0.6133,0.5957,0.6315,47.9
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",year,4737,0.958,0.9521,0.9637,0.3223,0.314,0.3312,0.4419,0.4142,0.4745,117.4
+"no first-of-month onsets, coarsening redrawn","PRACTITIONER RULE (final pick, as rule_ranges.pkl)",relative,4689,0.9904,0.9874,0.9927,0.9972,0.9961,0.9982,1.0968,1.0162,1.2444,470.2

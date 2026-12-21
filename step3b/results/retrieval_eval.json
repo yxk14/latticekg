@@ -1,0 +1,656 @@
+{
+ "LatticeKG engine (no LLM)": {
+  "latticekg": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   }
+  }
+ },
+ "gpt-oss-20b": {
+  "graphiti_receipt": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.58,
+     "confidently_wrong": 0.4033,
+     "said_possible": 0.0167,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.7767,
+     "confidently_wrong": 0.2117,
+     "said_possible": 0.0117,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.985,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.64,
+     "confidently_wrong": 0.31,
+     "said_possible": 0.05,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.7933,
+     "confidently_wrong": 0.1783,
+     "said_possible": 0.0283,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.985,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.5433,
+     "confidently_wrong": 0.4367,
+     "said_possible": 0.0167,
+     "unparsed": 0.0033
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.7617,
+     "confidently_wrong": 0.225,
+     "said_possible": 0.0117,
+     "unparsed": 0.0017
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.985,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.005,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "latticekg": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.8833,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1167,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9017,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0983,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.9825,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0175,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.8833,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1167,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9017,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0983,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.9825,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0175,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.8833,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.1167,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9017,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0983,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.9825,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0175,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "plain_kg": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.2,
+     "confidently_wrong": 0.7033,
+     "said_possible": 0.0967,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.4117,
+     "confidently_wrong": 0.38,
+     "said_possible": 0.2083,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.2925,
+     "confidently_wrong": 0.2025,
+     "said_possible": 0.505,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.29,
+     "confidently_wrong": 0.5433,
+     "said_possible": 0.1667,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.435,
+     "confidently_wrong": 0.3033,
+     "said_possible": 0.2617,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.2925,
+     "confidently_wrong": 0.2025,
+     "said_possible": 0.505,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.1433,
+     "confidently_wrong": 0.7833,
+     "said_possible": 0.0733,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.385,
+     "confidently_wrong": 0.4183,
+     "said_possible": 0.1967,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.2925,
+     "confidently_wrong": 0.2025,
+     "said_possible": 0.505,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "text": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.94,
+     "confidently_wrong": 0.0467,
+     "said_possible": 0.0133,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9417,
+     "confidently_wrong": 0.05,
+     "said_possible": 0.0083,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.9825,
+     "confidently_wrong": 0.0175,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.9133,
+     "confidently_wrong": 0.0733,
+     "said_possible": 0.0133,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9233,
+     "confidently_wrong": 0.07,
+     "said_possible": 0.0067,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.99,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.9,
+     "confidently_wrong": 0.0867,
+     "said_possible": 0.01,
+     "unparsed": 0.0033
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9133,
+     "confidently_wrong": 0.0783,
+     "said_possible": 0.0067,
+     "unparsed": 0.0017
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.96,
+     "confidently_wrong": 0.04,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   }
+  }
+ },
+ "qwen3-32b": {
+  "graphiti_receipt": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.72,
+     "confidently_wrong": 0.2667,
+     "said_possible": 0.0133,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.8033,
+     "confidently_wrong": 0.1817,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.96,
+     "confidently_wrong": 0.04,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.7467,
+     "confidently_wrong": 0.24,
+     "said_possible": 0.0133,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.8067,
+     "confidently_wrong": 0.1783,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.96,
+     "confidently_wrong": 0.04,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.7067,
+     "confidently_wrong": 0.28,
+     "said_possible": 0.0133,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.7967,
+     "confidently_wrong": 0.1883,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.96,
+     "confidently_wrong": 0.04,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "latticekg": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9883,
+     "confidently_wrong": 0.0083,
+     "said_possible": 0.0033,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.99,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9883,
+     "confidently_wrong": 0.0083,
+     "said_possible": 0.0033,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.99,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 1.0,
+     "confidently_wrong": 0.0,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.9883,
+     "confidently_wrong": 0.0083,
+     "said_possible": 0.0033,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.99,
+     "confidently_wrong": 0.01,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "plain_kg": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.4967,
+     "confidently_wrong": 0.4967,
+     "said_possible": 0.0067,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.5883,
+     "confidently_wrong": 0.34,
+     "said_possible": 0.0717,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.54,
+     "confidently_wrong": 0.4575,
+     "said_possible": 0.0025,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.5467,
+     "confidently_wrong": 0.4267,
+     "said_possible": 0.0267,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.6067,
+     "confidently_wrong": 0.305,
+     "said_possible": 0.0883,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.5425,
+     "confidently_wrong": 0.455,
+     "said_possible": 0.0025,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.47,
+     "confidently_wrong": 0.5233,
+     "said_possible": 0.0067,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.5783,
+     "confidently_wrong": 0.3467,
+     "said_possible": 0.075,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.54,
+     "confidently_wrong": 0.4575,
+     "said_possible": 0.0025,
+     "unparsed": 0.0
+    }
+   }
+  },
+  "text": {
+   "k=20": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.7833,
+     "confidently_wrong": 0.2167,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.7967,
+     "confidently_wrong": 0.2033,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.665,
+     "confidently_wrong": 0.3275,
+     "said_possible": 0.0075,
+     "unparsed": 0.0
+    }
+   },
+   "k=5": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.83,
+     "confidently_wrong": 0.17,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.82,
+     "confidently_wrong": 0.18,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.7325,
+     "confidently_wrong": 0.2675,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    }
+   },
+   "k=50": {
+    "A traps": {
+     "n": 300,
+     "exact_accuracy": 0.77,
+     "confidently_wrong": 0.23,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "A": {
+     "n": 600,
+     "exact_accuracy": 0.76,
+     "confidently_wrong": 0.24,
+     "said_possible": 0.0,
+     "unparsed": 0.0
+    },
+    "C": {
+     "n": 400,
+     "exact_accuracy": 0.66,
+     "confidently_wrong": 0.325,
+     "said_possible": 0.015,
+     "unparsed": 0.0
+    }
+   }
+  }
+ },
+ "text retriever recall (needed reports in top k)": {
+  "A k=20": 0.8633,
+  "A k=5": 0.685,
+  "A k=50": 0.9183,
+  "C k=20": 1.0,
+  "C k=5": 0.98,
+  "C k=50": 1.0
+ },
+ "corpus size per question (report versions of the drug), median": 63160.0
+}

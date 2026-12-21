@@ -1,0 +1,6 @@
+{
+ "n_items": {"A": 30, "C": 20},
+ "k": [5, 20],
+ "embedder": "hash",
+ "models": ["qwen3-32b"]
+}

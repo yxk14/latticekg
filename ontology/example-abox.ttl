@@ -1,0 +1,46 @@
+@prefix lkg:     <https://w3id.org/latticekg#> .
+@prefix time:    <http://www.w3.org/2006/time#> .
+@prefix biolink: <https://w3id.org/biolink/vocab/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix kl:      <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#> .
+@prefix at:      <https://w3id.org/biolink/vocab/AgentTypeEnum#> .
+@prefix RXNORM:  <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix ATC:     <http://purl.bioontology.org/ontology/ATC/> .
+@prefix MEDDRA:  <http://identifiers.org/meddra/> .
+
+# Worked example from the design notes (facts 1-7). Fact 4 is recorded in 2023.
+lkg:patient1 a biolink:Case . lkg:drugD a biolink:Drug . lkg:drugA a biolink:Drug . lkg:diseaseX a biolink:Disease .
+lkg:f1_s a lkg:EndpointBound ; lkg:hasLevel lkg:Exact ; lkg:earliest "2015-03-01T00:00:00"^^xsd:dateTime ; lkg:latest "2015-03-01T00:00:00"^^xsd:dateTime .
+lkg:f1_e a lkg:EndpointBound ; lkg:hasLevel lkg:Exact ; lkg:earliest "2021-06-01T00:00:00"^^xsd:dateTime ; lkg:latest "2021-06-01T00:00:00"^^xsd:dateTime .
+lkg:f1 a lkg:FirstLineRecommendation ; lkg:hasValidTime lkg:f1_vt ; lkg:recordedAt "2015-03-01T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:knowledge_assertion ; biolink:agent_type at:manual_agent ; lkg:provenance "guideline v1" ; biolink:temporal_interval_qualifier "2015-03-01/2021-06-01" ; lkg:objectEntity lkg:drugD .
+lkg:f1_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f1_s ; lkg:hasEndBound lkg:f1_e .
+lkg:f2_s a lkg:EndpointBound ; lkg:hasLevel lkg:Exact ; lkg:earliest "2021-06-01T00:00:00"^^xsd:dateTime ; lkg:latest "2021-06-01T00:00:00"^^xsd:dateTime .
+lkg:f2_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:f2 a lkg:SecondLineRecommendation ; lkg:hasValidTime lkg:f2_vt ; lkg:recordedAt "2021-06-01T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:knowledge_assertion ; biolink:agent_type at:manual_agent ; lkg:provenance "guideline v2" ; biolink:temporal_interval_qualifier "2021-06-01/.." ; lkg:objectEntity lkg:drugD ; lkg:supersedes lkg:f1 .
+lkg:f2_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f2_s ; lkg:hasEndBound lkg:f2_e ; lkg:openEnded true .
+lkg:f3_s a lkg:EndpointBound ; lkg:hasLevel lkg:Granular ; lkg:earliest "2019-08-01T00:00:00"^^xsd:dateTime ; lkg:latest "2019-08-31T00:00:00"^^xsd:dateTime ; lkg:hasGranularity time:unitMonth .
+lkg:f3_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:f3 a lkg:AdverseEventSignal ; lkg:hasValidTime lkg:f3_vt ; lkg:recordedAt "2019-08-15T00:00:00"^^xsd:dateTime ; lkg:confidence "0.6"^^xsd:decimal ; biolink:knowledge_level kl:statistical_association ; biolink:agent_type at:data_analysis_pipeline ; lkg:provenance "observational study" ; biolink:temporal_interval_qualifier "2019-08/.." ; lkg:objectEntity lkg:drugD .
+lkg:f3_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f3_s ; lkg:hasEndBound lkg:f3_e ; lkg:openEnded true .
+lkg:f4_s a lkg:EndpointBound ; lkg:hasLevel lkg:Granular ; lkg:earliest "2019-08-01T00:00:00"^^xsd:dateTime ; lkg:latest "2019-08-31T00:00:00"^^xsd:dateTime ; lkg:hasGranularity time:unitMonth .
+lkg:f4_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:f4 a lkg:EvidenceRefutation ; lkg:hasValidTime lkg:f4_vt ; lkg:recordedAt "2023-03-01T00:00:00"^^xsd:dateTime ; lkg:confidence "0.9"^^xsd:decimal ; biolink:knowledge_level kl:statistical_association ; biolink:agent_type at:data_analysis_pipeline ; lkg:provenance "meta-analysis" ; biolink:temporal_interval_qualifier "2019-08/.." ; lkg:refutes lkg:f3 .
+lkg:f4_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f4_s ; lkg:hasEndBound lkg:f4_e ; lkg:openEnded true .
+lkg:f5_s a lkg:EndpointBound ; lkg:hasLevel lkg:Granular ; lkg:earliest "2019-10-01T00:00:00"^^xsd:dateTime ; lkg:latest "2019-12-31T00:00:00"^^xsd:dateTime ; lkg:hasGranularity lkg:unitQuarter .
+lkg:f5_e a lkg:EndpointBound ; lkg:hasLevel lkg:Granular ; lkg:earliest "2019-10-01T00:00:00"^^xsd:dateTime ; lkg:latest "2019-12-31T00:00:00"^^xsd:dateTime ; lkg:hasGranularity lkg:unitQuarter .
+lkg:f5 a lkg:TreatmentFailure ; lkg:hasValidTime lkg:f5_vt ; lkg:recordedAt "2020-01-20T00:00:00"^^xsd:dateTime ; lkg:confidence "0.9"^^xsd:decimal ; biolink:knowledge_level kl:observation ; biolink:agent_type at:text_mining_agent ; lkg:provenance "text-mined clinical note" ; biolink:temporal_interval_qualifier "2019-36/2019-36" ; lkg:subjectEntity lkg:patient1 ; lkg:objectEntity lkg:drugA .
+lkg:f5_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f5_s ; lkg:hasEndBound lkg:f5_e .
+lkg:f6_s a lkg:EndpointBound ; lkg:hasLevel lkg:Exact ; lkg:earliest "2020-02-10T00:00:00"^^xsd:dateTime ; lkg:latest "2020-02-10T00:00:00"^^xsd:dateTime .
+lkg:f6_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:f6 a lkg:TreatmentEpisode ; lkg:hasValidTime lkg:f6_vt ; lkg:recordedAt "2020-02-11T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:observation ; biolink:agent_type at:manual_agent ; lkg:provenance "pharmacy record" ; biolink:temporal_interval_qualifier "2020-02-10/.." ; lkg:subjectEntity lkg:patient1 ; lkg:objectEntity lkg:drugD ; lkg:precededByFailure lkg:f5 .
+lkg:f6_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f6_s ; lkg:hasEndBound lkg:f6_e ; lkg:openEnded true .
+lkg:f7_s a lkg:EndpointBound ; lkg:hasLevel lkg:Relative ; lkg:anchoredAfter lkg:f6 .
+lkg:f7_e a lkg:EndpointBound ; lkg:hasLevel lkg:Unknown .
+lkg:f7 a lkg:LabObservation ; lkg:hasValidTime lkg:f7_vt ; lkg:recordedAt "2022-06-30T00:00:00"^^xsd:dateTime ; lkg:confidence "1.0"^^xsd:decimal ; biolink:knowledge_level kl:observation ; biolink:agent_type at:manual_agent ; lkg:provenance "lab flag (date missing)" ; lkg:subjectEntity lkg:patient1 .
+lkg:f7_vt a lkg:UncertainInterval ; lkg:hasStartBound lkg:f7_s ; lkg:hasEndBound lkg:f7_e .

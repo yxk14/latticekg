@@ -1,0 +1,49 @@
+{
+ "quarters": {
+  "first": "2016Q1",
+  "last": "2025Q4"
+ },
+ "top_k_drugs": 150,
+ "max_reports_per_drug": 5000,
+ "min_targets_rare_drug": 200,
+ "split": {
+  "train_until": "2021-12-31",
+  "calib_until": "2022-12-31"
+ },
+ "coarsen": {
+  "month": 0.4,
+  "quarter": 0.3,
+  "year": 0.15,
+  "relative": 0.15
+ },
+ "model": {
+  "state_dim": 64,
+  "hidden": 48,
+  "chunk": 256,
+  "epochs": 8,
+  "batch_drugs": 16,
+  "lr": 0.003,
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "alpha": 0.1,
+ "qa": {
+  "n_signal_items": 20000,
+  "onset_window_days": 30
+ },
+ "download": {
+  "faers_page": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+  "dailymed": true,
+  "rxclass": true,
+  "retries": 5,
+  "timeout": 120
+ },
+ "export": {
+  "sample_cases": 1000,
+  "max_cases": null,
+  "soft_slack_days": 22
+ }
+}

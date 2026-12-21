@@ -1,0 +1,11 @@
+{
+  "P4_no_leakage": {
+    "trials": 200,
+    "violations": 0
+  },
+  "P5_narrowing": {
+    "trials": 5000,
+    "violations": 0,
+    "mean_width_ratio_untrained": 0.366
+  }
+}

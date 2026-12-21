@@ -1,0 +1,17 @@
+# Permanent identifiers for LatticeKG (https://w3id.org/latticekg)
+# Maintainer: Yoohwan Kim, University of Nevada, Las Vegas (GitHub: GITHUB_USER)
+# Replace GITHUB_USER with the GitHub account that hosts the latticekg repository before submitting.
+Options +FollowSymLinks
+RewriteEngine on
+
+# Machine requests (Turtle / RDF) get the ontology file; browsers get the documentation page.
+RewriteCond %{HTTP_ACCEPT} (text/turtle|application/rdf\+xml|application/n-triples|application/ld\+json) [NC]
+RewriteRule ^$ https://raw.githubusercontent.com/GITHUB_USER/latticekg/main/ontology/latticekg.ttl [R=303,L]
+
+# Versioned IRIs: https://w3id.org/latticekg/0.2 and the PV module
+RewriteRule ^([0-9]+\.[0-9]+)$ https://raw.githubusercontent.com/GITHUB_USER/latticekg/v$1/ontology/latticekg.ttl [R=303,L]
+RewriteRule ^pv(/[0-9.]+)?$ https://raw.githubusercontent.com/GITHUB_USER/latticekg/main/ontology/latticekg-pv.ttl [R=303,L]
+RewriteRule ^shapes$ https://raw.githubusercontent.com/GITHUB_USER/latticekg/main/ontology/shapes.ttl [R=303,L]
+
+# Everything else (including term IRIs such as https://w3id.org/latticekg#UncertainInterval) -> docs
+RewriteRule ^.*$ https://GITHUB_USER.github.io/latticekg/ [R=303,L]

@@ -1,0 +1,5 @@
+owlready2
+rdflib
+pyshacl
+meteor-reasoner==2.0.0
+numpy

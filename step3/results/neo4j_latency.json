@@ -1,0 +1,42 @@
+{
+ "edges_loaded": 5000000,
+ "load_minutes": 2.2,
+ "queries_per_shape": 500,
+ "no_index": {
+  "plain": {
+   "median_ms": 2.06,
+   "p95_ms": 6.29
+  },
+  "as_of": {
+   "median_ms": 2.87,
+   "p95_ms": 7.56
+  },
+  "as_of_onset": {
+   "median_ms": 2.88,
+   "p95_ms": 7.76
+  },
+  "neighbour": {
+   "median_ms": 21.99,
+   "p95_ms": 145.2
+  }
+ },
+ "with_range_index": {
+  "plain": {
+   "median_ms": 2.43,
+   "p95_ms": 6.42
+  },
+  "as_of": {
+   "median_ms": 2.71,
+   "p95_ms": 7.46
+  },
+  "as_of_onset": {
+   "median_ms": 2.78,
+   "p95_ms": 7.66
+  },
+  "neighbour": {
+   "median_ms": 21.34,
+   "p95_ms": 142.89
+  }
+ },
+ "note": "Overhead of the as-of cut = as_of minus plain. Times are per query, warm cache, single client."
+}

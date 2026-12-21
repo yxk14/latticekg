@@ -1,0 +1,177 @@
+{
+ "setup": {
+  "train": 868950,
+  "calib": 173876,
+  "test": 40471,
+  "device": "cuda",
+  "alpha": 0.1,
+  "epochs": 30,
+  "dim": 32,
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "lattice range alone": {
+  "all": {
+   "n": 40471,
+   "coverage": 0.9907,
+   "width_ratio": 0.877,
+   "interval_score": 0.9847
+  },
+  "rare_drugs": {
+   "n": 7543,
+   "coverage": 0.9882,
+   "width_ratio": 0.8349,
+   "interval_score": 0.9991
+  },
+  "common_drugs": {
+   "n": 32928,
+   "coverage": 0.9912,
+   "width_ratio": 0.8867,
+   "interval_score": 0.9815
+  }
+ },
+ "practitioner rule (step 2)": {
+  "all": {
+   "n": 40471,
+   "coverage": 0.9614,
+   "width_ratio": 0.7644,
+   "interval_score": 0.929
+  },
+  "rare_drugs": {
+   "n": 7543,
+   "coverage": 0.9552,
+   "width_ratio": 0.7405,
+   "interval_score": 0.9705
+  },
+  "common_drugs": {
+   "n": 32928,
+   "coverage": 0.9629,
+   "width_ratio": 0.7699,
+   "interval_score": 0.9195
+  }
+ },
+ "point embedding + calibrated band, joined with lattice": {
+  "all": {
+   "coverage": [
+    0.9706,
+    0.0003
+   ],
+   "width_ratio": [
+    0.8598,
+    0.0002
+   ],
+   "interval_score": [
+    1.1131,
+    0.0026
+   ]
+  },
+  "rare_drugs": {
+   "coverage": [
+    0.9698,
+    0.0008
+   ],
+   "interval_score": [
+    1.1108,
+    0.0024
+   ]
+  },
+  "common_drugs": {
+   "coverage": [
+    0.9707,
+    0.0002
+   ],
+   "interval_score": [
+    1.1136,
+    0.0026
+   ]
+  },
+  "empty_joins": [
+   0.0738,
+   0.0004
+  ]
+ },
+ "box embedding, joined with lattice": {
+  "all": {
+   "coverage": [
+    0.937,
+    0.0005
+   ],
+   "width_ratio": [
+    0.7597,
+    0.0009
+   ],
+   "interval_score": [
+    1.3228,
+    0.0136
+   ]
+  },
+  "rare_drugs": {
+   "coverage": [
+    0.9355,
+    0.003
+   ],
+   "interval_score": [
+    1.3646,
+    0.0491
+   ]
+  },
+  "common_drugs": {
+   "coverage": [
+    0.9374,
+    0.0012
+   ],
+   "interval_score": [
+    1.3132,
+    0.006
+   ]
+  },
+  "empty_joins": [
+   0.0612,
+   0.0012
+  ]
+ },
+ "lattice-aware box (trained through the join)": {
+  "all": {
+   "coverage": [
+    0.9201,
+    0.0309
+   ],
+   "width_ratio": [
+    0.7886,
+    0.0471
+   ],
+   "interval_score": [
+    1.0442,
+    0.0736
+   ]
+  },
+  "rare_drugs": {
+   "coverage": [
+    0.9252,
+    0.0331
+   ],
+   "interval_score": [
+    1.044,
+    0.0379
+   ]
+  },
+  "common_drugs": {
+   "coverage": [
+    0.919,
+    0.0329
+   ],
+   "interval_score": [
+    1.0443,
+    0.0818
+   ]
+  },
+  "empty_joins": [
+   0.0329,
+   0.0283
+  ]
+ },
+ "note": "mean and std over seeds as [mean, std]. Interval score: (width + 20 x miss) / recorded width; lower is better."
+}

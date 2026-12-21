@@ -1,0 +1,118 @@
+{
+  "setup": {
+    "train_patients": 4000,
+    "test_patients": 1000,
+    "test_targets": 1601,
+    "alpha": 0.1,
+    "note": "synthetic patients; illustrative clinical logic"
+  },
+  "original_range": {
+    "EGFRDecline": {
+      "n": 1000,
+      "coverage": 1.0,
+      "width_ratio": 1.0,
+      "mean_width_days": 84.7,
+      "interval_score_norm": 1.0,
+      "guard_rejections": 578
+    },
+    "GenitalInfection": {
+      "n": 601,
+      "coverage": 1.0,
+      "width_ratio": 1.0,
+      "mean_width_days": 85.7,
+      "interval_score_norm": 1.0,
+      "guard_rejections": 0
+    }
+  },
+  "symbolic_only (axioms)": {
+    "EGFRDecline": {
+      "n": 1000,
+      "coverage": 1.0,
+      "width_ratio": 0.825,
+      "mean_width_days": 69.7,
+      "interval_score_norm": 0.825,
+      "guard_rejections": 0
+    },
+    "GenitalInfection": {
+      "n": 601,
+      "coverage": 1.0,
+      "width_ratio": 1.0,
+      "mean_width_days": 85.7,
+      "interval_score_norm": 1.0,
+      "guard_rejections": 0
+    }
+  },
+  "fixed_shrink": {
+    "EGFRDecline": {
+      "n": 1000,
+      "coverage": 0.855,
+      "width_ratio": 0.718,
+      "mean_width_days": 60.6,
+      "interval_score_norm": 0.82,
+      "guard_rejections": 0
+    },
+    "GenitalInfection": {
+      "n": 601,
+      "coverage": 0.967,
+      "width_ratio": 0.87,
+      "mean_width_days": 74.5,
+      "interval_score_norm": 0.881,
+      "guard_rejections": 0
+    }
+  },
+  "fixed_shrink_fraction": 0.87,
+  "GRU memory (TGN-style)": {
+    "EGFRDecline": {
+      "n": 1000,
+      "coverage": 0.888,
+      "width_ratio": 0.512,
+      "mean_width_days": 30.5,
+      "interval_score_norm": 0.577,
+      "guard_rejections": 0
+    },
+    "GenitalInfection": {
+      "n": 601,
+      "coverage": 0.908,
+      "width_ratio": 0.565,
+      "mean_width_days": 45.2,
+      "interval_score_norm": 0.631,
+      "guard_rejections": 0
+    }
+  },
+  "SSM, no ontology gating": {
+    "EGFRDecline": {
+      "n": 1000,
+      "coverage": 0.902,
+      "width_ratio": 0.504,
+      "mean_width_days": 29.2,
+      "interval_score_norm": 0.561,
+      "guard_rejections": 0
+    },
+    "GenitalInfection": {
+      "n": 601,
+      "coverage": 0.91,
+      "width_ratio": 0.567,
+      "mean_width_days": 44.9,
+      "interval_score_norm": 0.626,
+      "guard_rejections": 0
+    }
+  },
+  "SSM, ontology-gated (LatticeKG)": {
+    "EGFRDecline": {
+      "n": 1000,
+      "coverage": 0.873,
+      "width_ratio": 0.453,
+      "mean_width_days": 26.0,
+      "interval_score_norm": 0.567,
+      "guard_rejections": 0
+    },
+    "GenitalInfection": {
+      "n": 601,
+      "coverage": 0.829,
+      "width_ratio": 0.506,
+      "mean_width_days": 40.3,
+      "interval_score_norm": 0.659,
+      "guard_rejections": 0
+    }
+  }
+}

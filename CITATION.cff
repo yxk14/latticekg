@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this archive."
+title: "LatticeKG: code, ontology and question generators"
+authors:
+  - family-names: Kim
+    given-names: Yoohwan
+    affiliation: "University of Nevada, Las Vegas"
+  - family-names: Jo
+    given-names: Juyeon
+    affiliation: "University of Nevada, Las Vegas"
+license: MIT
+repository-code: "https://github.com/yxk14/latticekg"
+preferred-citation:
+  type: conference-paper
+  title: "LatticeKG: Temporal Reasoning over Biomedical Knowledge Graphs with Vague and Late-Reported Dates"
+  authors:
+    - family-names: Kim
+      given-names: Yoohwan
+    - family-names: Jo
+      given-names: Juyeon
+  collection-title: "IEEE International Conference on AI x Data and Knowledge Engineering (AIxDKE 2027)"
+  year: 2027

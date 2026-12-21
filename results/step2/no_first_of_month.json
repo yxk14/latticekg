@@ -1,0 +1,193 @@
+{
+ "exclusion_rule": "the latest report version's exact onset date (event_dt) is day 1 of a month",
+ "conditions": {
+  "all targets (original benchmark)": "benchmark.pkl targets as used by the paper's engine stages",
+  "no first-of-month onsets": "the same targets minus the excluded reports; every kept report keeps the hidden range the paper used (paired comparison; the exclusion commutes with the per-row coarsening draw)",
+  "no first-of-month onsets, coarsening redrawn": "build_benchmark.targets rerun with seed 0 and the exclusion applied before coarsening (robustness check: the random coarsening is redrawn)"
+ },
+ "unfiltered_rebuild_matches_original_targets": false,
+ "all targets (original benchmark)": {
+  "counts": {
+   "latest_reports_with_exact_onset_and_start": 1574624,
+   "candidate_reports": 1439603,
+   "candidates_with_onset_on_1st": 216365,
+   "share_on_1st": 0.1503,
+   "note": "targets from benchmark.pkl",
+   "targets_after_coarsening": 1439296,
+   "targets_in_stage5_eval_subset": 142954,
+   "test_targets": 40471,
+   "split": {
+    "train": 84918,
+    "test": 40471,
+    "calib": 17565
+   },
+   "kind_mix_test": {
+    "month": 0.4013,
+    "quarter": 0.298,
+    "relative": 0.1529,
+    "year": 0.1479
+   },
+   "share_onset_on_1st_in_test_targets": 0.2247
+  },
+  "narrowing": {
+   "condition": "all targets (original benchmark)",
+   "targets": 142954,
+   "test_targets": 40471,
+   "rare_drugs": 32,
+   "rare_cut_train_targets": 286.0,
+   "soft_bound_slack_days_train": -3.0,
+   "soft_bound_slack_days_calibration": -23.0,
+   "slack_used_by_final_rule": "train",
+   "chosen_threshold_days_train_slack": "60",
+   "chosen_threshold_days_calibration_slack": "60",
+   "threshold_sweep_train_slack": {
+    "0": 1.0359,
+    "30": 0.9801,
+    "60": 0.8852,
+    "90": 0.8905,
+    "120": 0.8992,
+    "180": 0.9022,
+    "270": 0.9082,
+    "365": 0.9222,
+    "never": 0.9227
+   },
+   "threshold_sweep_calibration_slack": {
+    "0": 1.0632,
+    "30": 1.0074,
+    "60": 0.9125,
+    "90": 0.9178,
+    "120": 0.9265,
+    "180": 0.9295,
+    "270": 0.9356,
+    "365": 0.9495,
+    "never": 0.95
+   },
+   "report_date_axiom_violation_rate": 0.0001
+  }
+ },
+ "no first-of-month onsets": {
+  "counts": {
+   "latest_reports_with_exact_onset_and_start": 1574624,
+   "candidate_reports": 1439603,
+   "candidates_with_onset_on_1st": 216365,
+   "share_on_1st": 0.1503,
+   "note": "benchmark.pkl targets minus the exclusion",
+   "targets_after_coarsening": 1222955,
+   "targets_in_stage5_eval_subset": 122754,
+   "test_targets": 31378,
+   "split": {
+    "train": 77994,
+    "test": 31378,
+    "calib": 13382
+   },
+   "kind_mix_test": {
+    "month": 0.3985,
+    "quarter": 0.3,
+    "relative": 0.152,
+    "year": 0.1495
+   },
+   "share_onset_on_1st_in_test_targets": 0.0
+  },
+  "narrowing": {
+   "condition": "no first-of-month onsets",
+   "targets": 122754,
+   "test_targets": 31378,
+   "rare_drugs": 32,
+   "rare_cut_train_targets": 255.8,
+   "soft_bound_slack_days_train": 0.0,
+   "soft_bound_slack_days_calibration": 0.0,
+   "slack_used_by_final_rule": "train",
+   "chosen_threshold_days_train_slack": "0",
+   "chosen_threshold_days_calibration_slack": "0",
+   "threshold_sweep_train_slack": {
+    "0": 0.6926,
+    "30": 0.7285,
+    "60": 0.7677,
+    "90": 0.7971,
+    "120": 0.8211,
+    "180": 0.825,
+    "270": 0.8345,
+    "365": 0.8526,
+    "never": 0.8537
+   },
+   "threshold_sweep_calibration_slack": {
+    "0": 0.6926,
+    "30": 0.7285,
+    "60": 0.7677,
+    "90": 0.7971,
+    "120": 0.8211,
+    "180": 0.825,
+    "270": 0.8345,
+    "365": 0.8526,
+    "never": 0.8537
+   },
+   "report_date_axiom_violation_rate": 0.0001
+  }
+ },
+ "no first-of-month onsets, coarsening redrawn": {
+  "counts": {
+   "latest_reports_with_exact_onset_and_start": 1574624,
+   "candidate_reports": 1439603,
+   "candidates_with_onset_on_1st": 216365,
+   "share_on_1st": 0.1503,
+   "targets_after_coarsening": 1222981,
+   "targets_in_stage5_eval_subset": 122735,
+   "test_targets": 31375,
+   "split": {
+    "train": 77979,
+    "test": 31375,
+    "calib": 13381
+   },
+   "kind_mix_test": {
+    "month": 0.4007,
+    "quarter": 0.2989,
+    "year": 0.151,
+    "relative": 0.1495
+   },
+   "share_onset_on_1st_in_test_targets": 0.0
+  },
+  "narrowing": {
+   "condition": "no first-of-month onsets, coarsening redrawn",
+   "targets": 122735,
+   "test_targets": 31375,
+   "rare_drugs": 32,
+   "rare_cut_train_targets": 255.8,
+   "soft_bound_slack_days_train": 0.0,
+   "soft_bound_slack_days_calibration": 0.0,
+   "slack_used_by_final_rule": "train",
+   "chosen_threshold_days_train_slack": "0",
+   "chosen_threshold_days_calibration_slack": "0",
+   "threshold_sweep_train_slack": {
+    "0": 0.6907,
+    "30": 0.7278,
+    "60": 0.7719,
+    "90": 0.7927,
+    "120": 0.8205,
+    "180": 0.8248,
+    "270": 0.8346,
+    "365": 0.8558,
+    "never": 0.8581
+   },
+   "threshold_sweep_calibration_slack": {
+    "0": 0.6907,
+    "30": 0.7278,
+    "60": 0.7719,
+    "90": 0.7927,
+    "120": 0.8205,
+    "180": 0.8248,
+    "270": 0.8346,
+    "365": 0.8558,
+    "never": 0.8581
+   },
+   "report_date_axiom_violation_rate": 0.0001
+  }
+ },
+ "reports_excluded": {
+  "candidate_reports_with_onset_on_1st": 216365,
+  "share_of_candidates": 0.1503,
+  "targets_removed": 216341,
+  "eval_subset_targets_removed": 20200,
+  "test_targets_removed": 9093,
+  "share_of_test_targets": 0.2247
+ }
+}
